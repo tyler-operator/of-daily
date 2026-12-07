@@ -76,7 +76,7 @@
     {
       "slug": "006-sde-vs-ebitda",
       "title": "What is SDE, and why small businesses trade near 5x",
-      "status": "ready",
+      "status": "published",
       "publish_at": "2026-12-07",
       "caption": "posts/006-sde-vs-ebitda/caption.txt",
       "slides": [
@@ -88,7 +88,9 @@
         "posts/006-sde-vs-ebitda/sde_06.jpg",
         "posts/006-sde-vs-ebitda/sde_07.jpg",
         "posts/006-sde-vs-ebitda/sde_08.jpg"
-      ]
+      ],
+      "published_at": "2026-12-07T14:54:03Z",
+      "media_id": "18394240561225843"
     }
   ]
 }
