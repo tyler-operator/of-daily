@@ -93,6 +93,25 @@
       ],
       "published_at": "2026-12-07T14:54:03Z",
       "media_id": "18394240561225843"
+    },
+    {
+      "slug": "007-sheet-metal-v2",
+      "title": "Sheet metal fabrication (v2, 10 slides)",
+      "status": "draft",
+      "publish_at": "2026-12-07",
+      "caption": "posts/007-sheet-metal-v2/caption.txt",
+      "slides": [
+        "posts/007-sheet-metal-v2/sheet_01.jpg",
+        "posts/007-sheet-metal-v2/sheet_02.jpg",
+        "posts/007-sheet-metal-v2/sheet_03.jpg",
+        "posts/007-sheet-metal-v2/sheet_04.jpg",
+        "posts/007-sheet-metal-v2/sheet_05.jpg",
+        "posts/007-sheet-metal-v2/sheet_06.jpg",
+        "posts/007-sheet-metal-v2/sheet_07.jpg",
+        "posts/007-sheet-metal-v2/sheet_08.jpg",
+        "posts/007-sheet-metal-v2/sheet_09.jpg",
+        "posts/007-sheet-metal-v2/sheet_10.jpg"
+      ]
     }
   ]
 }
