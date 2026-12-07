@@ -42,7 +42,7 @@
     {
       "slug": "004-sheet-metal-job-shop",
       "title": "The laser is the cheap part",
-      "status": "ready",
+      "status": "published",
       "publish_at": "2026-12-07",
       "caption": "posts/004-sheet-metal-job-shop/caption.txt",
       "slides": [
@@ -54,7 +54,9 @@
         "posts/004-sheet-metal-job-shop/sheet_06.jpg",
         "posts/004-sheet-metal-job-shop/sheet_07.jpg",
         "posts/004-sheet-metal-job-shop/sheet_08.jpg"
-      ]
+      ],
+      "published_at": "2026-12-07T15:32:32Z",
+      "media_id": "18022142477988252"
     },
     {
       "slug": "005-week-in-industry-dec-4",
