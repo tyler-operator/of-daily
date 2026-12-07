@@ -1,0 +1,13 @@
+The laser is the machine everyone shows you. On a typical bracket order it's 4% of the price.
+
+50 steel brackets, two bends, four welds, black powder coat. C$1,216.
+The laser runs 18 minutes. The hands take about three hours. The quote takes about a week, and nobody bills for it.
+The coater takes 39% of the price. The welder 19%. Steel 15%.
+
+A welder by hand has the arc on 12% to 20% of the shift. In a cobot cell, 70% to 80%.
+
+Before a second laser, time the quote, measure arc-on, and add up the coating bill.
+
+Source: Operators Fund, Sheet metal and fabrication report (1 Dec 2026). Order is modeled.
+
+#sheetmetal #fabrication #welding #manufacturing #metalfabrication #canadianmanufacturing #operations #smallbusiness #businessowner #automation

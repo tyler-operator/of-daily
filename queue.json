@@ -38,6 +38,57 @@
       ],
       "published_at": "2026-11-17T18:01:48Z",
       "media_id": "17930979759440361"
+    },
+    {
+      "slug": "004-sheet-metal-job-shop",
+      "title": "The laser is the cheap part",
+      "status": "ready",
+      "publish_at": "2026-12-07",
+      "caption": "posts/004-sheet-metal-job-shop/caption.txt",
+      "slides": [
+        "posts/004-sheet-metal-job-shop/sheet_01.jpg",
+        "posts/004-sheet-metal-job-shop/sheet_02.jpg",
+        "posts/004-sheet-metal-job-shop/sheet_03.jpg",
+        "posts/004-sheet-metal-job-shop/sheet_04.jpg",
+        "posts/004-sheet-metal-job-shop/sheet_05.jpg",
+        "posts/004-sheet-metal-job-shop/sheet_06.jpg",
+        "posts/004-sheet-metal-job-shop/sheet_07.jpg",
+        "posts/004-sheet-metal-job-shop/sheet_08.jpg"
+      ]
+    },
+    {
+      "slug": "005-week-in-industry-dec-4",
+      "title": "The week in Canadian industry: 30 Nov to 4 Dec",
+      "status": "ready",
+      "publish_at": "2026-12-07",
+      "caption": "posts/005-week-in-industry-dec-4/caption.txt",
+      "slides": [
+        "posts/005-week-in-industry-dec-4/news_01.jpg",
+        "posts/005-week-in-industry-dec-4/news_02.jpg",
+        "posts/005-week-in-industry-dec-4/news_03.jpg",
+        "posts/005-week-in-industry-dec-4/news_04.jpg",
+        "posts/005-week-in-industry-dec-4/news_05.jpg",
+        "posts/005-week-in-industry-dec-4/news_06.jpg",
+        "posts/005-week-in-industry-dec-4/news_07.jpg",
+        "posts/005-week-in-industry-dec-4/news_08.jpg"
+      ]
+    },
+    {
+      "slug": "006-sde-vs-ebitda",
+      "title": "What is SDE, and why small businesses trade near 5x",
+      "status": "ready",
+      "publish_at": "2026-12-07",
+      "caption": "posts/006-sde-vs-ebitda/caption.txt",
+      "slides": [
+        "posts/006-sde-vs-ebitda/sde_01.jpg",
+        "posts/006-sde-vs-ebitda/sde_02.jpg",
+        "posts/006-sde-vs-ebitda/sde_03.jpg",
+        "posts/006-sde-vs-ebitda/sde_04.jpg",
+        "posts/006-sde-vs-ebitda/sde_05.jpg",
+        "posts/006-sde-vs-ebitda/sde_06.jpg",
+        "posts/006-sde-vs-ebitda/sde_07.jpg",
+        "posts/006-sde-vs-ebitda/sde_08.jpg"
+      ]
     }
   ]
 }
