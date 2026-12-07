@@ -42,7 +42,7 @@
     {
       "slug": "004-sheet-metal-job-shop",
       "title": "The laser is the cheap part",
-      "status": "ready",
+      "status": "draft",
       "publish_at": "2026-12-07",
       "caption": "posts/004-sheet-metal-job-shop/caption.txt",
       "slides": [
@@ -59,7 +59,7 @@
     {
       "slug": "005-week-in-industry-dec-4",
       "title": "The week in Canadian industry: 30 Nov to 4 Dec",
-      "status": "ready",
+      "status": "draft",
       "publish_at": "2026-12-07",
       "caption": "posts/005-week-in-industry-dec-4/caption.txt",
       "slides": [
@@ -76,7 +76,7 @@
     {
       "slug": "006-sde-vs-ebitda",
       "title": "What is SDE, and why small businesses trade near 5x",
-      "status": "ready",
+      "status": "draft",
       "publish_at": "2026-12-07",
       "caption": "posts/006-sde-vs-ebitda/caption.txt",
       "slides": [
