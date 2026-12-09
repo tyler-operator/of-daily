@@ -97,7 +97,7 @@
     {
       "slug": "007-sheet-metal-v2",
       "title": "Sheet metal fabrication (v2, 10 slides)",
-      "status": "ready",
+      "status": "published",
       "publish_at": "2026-12-08",
       "caption": "posts/007-sheet-metal-v2/caption.txt",
       "slides": [
@@ -111,7 +111,9 @@
         "posts/007-sheet-metal-v2/sheet_08.jpg",
         "posts/007-sheet-metal-v2/sheet_09.jpg",
         "posts/007-sheet-metal-v2/sheet_10.jpg"
-      ]
+      ],
+      "published_at": "2026-12-09T02:46:38Z",
+      "media_id": "18069560933795400"
     }
   ]
 }
