@@ -1,19 +1,18 @@
-Sheet metal fabrication: shops that cut, bend, weld and coat steel to a customer's drawing.
+Sheet metal fabrication: shops that cut, bend, weld and coat steel parts to a customer's drawing.
 
-$46B a year across 5,750 shops in the US and Canada. Two thirds have fewer than 20 people. The biggest 6% do 39% of the sales.
+A $46B market across the US and Canada. 94% of shops have under 100 people. $52B of fabricated metal is still bought abroad every year.
 
-The median shop earns about 11% EBITDA. The frontier, the top 10%, earns 22% or more. That gap is worth about $5B a year.
+The median shop earns 11% EBITDA. The top 10% earn 22% or more. Same machines.
 
-The market grows about 2% a year to roughly $50B by 2030, closer to 4% with onshoring. And about $52B a year more fabricated metal is bought abroad than sold abroad. That is work waiting to come home. Shops under 100 people sell $28B today. At the frontier margin that's about $6B of EBITDA, double the $3B at the median.
+Where the gap comes from:
+The coater takes 39% of the price. Bring it in-house and about 20% of each part's price comes back to you.
+50% of jobs go to the first shop to quote. The median shop takes 5.7 days. The frontier takes 15 minutes.
+Office automation is worth about $360K a year to the average 20 to 99 person shop. Production about $500K.
 
-One step holds 39% of the price. Most shops hand it to someone else.
+11% to 22%. 2x the profit. That's the work.
 
-50 steel brackets, two bends, four welds, black powder coat. $1,216.
-The coat is 39% of the price. The welder 19%. Steel 15%. The laser 4%.
-The laser runs 18 minutes. The hands take about three hours. The quote takes about a week, and nobody bills for it.
+Follow for daily market breakdowns.
 
-A shop doing more than about $2M a year of coated work should price its own coating line before a second laser.
+Sources: US Census; Statistics Canada; ISED; FMA via The Fabricator; CT Acquisitions; ITR Economics; Anthropic labour market research; Paperless Parts; Operators Fund sheet metal and fabrication report. Several figures are modeled. All figures USD.
 
-Sources: US Census; Statistics Canada; ISED; FMA via The Fabricator; CT Acquisitions; Operators Fund, Sheet metal and fabrication report (1 Dec 2026). Order and sales by size are modeled. All figures USD.
-
-#sheetmetal #fabrication #welding #manufacturing #metalfabrication #metalworking #operations #smallbusiness #businessowner #powdercoating
+#sheetmetal #fabrication #metalfabrication #welding #manufacturing #powdercoating #automation #operations #smallbusiness #businessowner
