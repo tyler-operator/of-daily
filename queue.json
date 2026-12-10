@@ -4,7 +4,7 @@
     {
       "slug": "008-wire-harness",
       "title": "Wire harness and cable assembly",
-      "status": "ready",
+      "status": "published",
       "publish_at": "2026-12-10",
       "caption": "posts/008-wire-harness/caption.txt",
       "slides": [
@@ -18,7 +18,9 @@
         "posts/008-wire-harness/wire_08.jpg",
         "posts/008-wire-harness/wire_09.jpg",
         "posts/008-wire-harness/wire_10.jpg"
-      ]
+      ],
+      "published_at": "2026-12-10T16:33:33Z",
+      "media_id": "18062835413804892"
     },
     {
       "slug": "002-ice-resurfacer",
