@@ -2,6 +2,25 @@
   "_comment": "The publisher takes the first entry with status 'ready' whose publish_at is today or earlier. Set status to 'draft' to hold one back. 'published' entries are skipped and keep their media_id.",
   "posts": [
     {
+      "slug": "008-wire-harness",
+      "title": "Wire harness and cable assembly",
+      "status": "ready",
+      "publish_at": "2026-12-10",
+      "caption": "posts/008-wire-harness/caption.txt",
+      "slides": [
+        "posts/008-wire-harness/wire_01.jpg",
+        "posts/008-wire-harness/wire_02.jpg",
+        "posts/008-wire-harness/wire_03.jpg",
+        "posts/008-wire-harness/wire_04.jpg",
+        "posts/008-wire-harness/wire_05.jpg",
+        "posts/008-wire-harness/wire_06.jpg",
+        "posts/008-wire-harness/wire_07.jpg",
+        "posts/008-wire-harness/wire_08.jpg",
+        "posts/008-wire-harness/wire_09.jpg",
+        "posts/008-wire-harness/wire_10.jpg"
+      ]
+    },
+    {
       "slug": "002-ice-resurfacer",
       "title": "The ice resurfacer",
       "status": "published",
