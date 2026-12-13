@@ -2,9 +2,10 @@ name: publish
 
 on:
   schedule:
-    # 07:12 ET. Jittered off the hour so it is not queued behind every
-    # other cron on GitHub's scheduler. UTC, so this drifts an hour with DST.
-    - cron: "12 11 * * 1-5"
+    # 06:55 ET (EST), 15 min after the website release task (06:40 ET), so the
+    # carousel lands after its case is live. UTC, so this moves to 07:55 ET
+    # when DST starts on Mar 8; change to "55 10 * * 1-5" then.
+    - cron: "55 11 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:
