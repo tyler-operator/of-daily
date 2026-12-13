@@ -135,6 +135,25 @@
       ],
       "published_at": "2026-12-09T02:46:38Z",
       "media_id": "18069560933795400"
+    },
+    {
+      "slug": "009-sales-when-game",
+      "title": "Sales is a when game",
+      "status": "ready",
+      "publish_at": "2026-12-14",
+      "caption": "posts/009-sales-when-game/caption.txt",
+      "slides": [
+        "posts/009-sales-when-game/when_01.jpg",
+        "posts/009-sales-when-game/when_02.jpg",
+        "posts/009-sales-when-game/when_03.jpg",
+        "posts/009-sales-when-game/when_04.jpg",
+        "posts/009-sales-when-game/when_05.jpg",
+        "posts/009-sales-when-game/when_06.jpg",
+        "posts/009-sales-when-game/when_07.jpg",
+        "posts/009-sales-when-game/when_08.jpg",
+        "posts/009-sales-when-game/when_09.jpg",
+        "posts/009-sales-when-game/when_10.jpg"
+      ]
     }
   ]
 }
