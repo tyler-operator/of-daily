@@ -139,7 +139,7 @@
     {
       "slug": "009-sales-when-game",
       "title": "Sales is a when game",
-      "status": "ready",
+      "status": "published",
       "publish_at": "2026-12-14",
       "caption": "posts/009-sales-when-game/caption.txt",
       "slides": [
@@ -153,7 +153,9 @@
         "posts/009-sales-when-game/when_08.jpg",
         "posts/009-sales-when-game/when_09.jpg",
         "posts/009-sales-when-game/when_10.jpg"
-      ]
+      ],
+      "published_at": "2026-12-14T16:00:08Z",
+      "media_id": "18123536638767215"
     }
   ]
 }
