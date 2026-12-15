@@ -160,7 +160,7 @@
     {
       "slug": "010-wire-rope",
       "title": "Wire rope, rigging and lifting",
-      "status": "ready",
+      "status": "published",
       "publish_at": "2026-12-15",
       "caption": "posts/010-wire-rope/caption.txt",
       "slides": [
@@ -174,7 +174,9 @@
         "posts/010-wire-rope/rope_08.jpg",
         "posts/010-wire-rope/rope_09.jpg",
         "posts/010-wire-rope/rope_10.jpg"
-      ]
+      ],
+      "published_at": "2026-12-15T19:07:57Z",
+      "media_id": "17971147761210377"
     }
   ]
 }
