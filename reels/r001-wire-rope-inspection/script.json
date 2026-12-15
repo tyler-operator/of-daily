@@ -1,39 +1,145 @@
 {
-  "title": "The law sends every sling in Canada back once a year",
+  "title": "Every crane in Canada stops once a year. Not for weather.",
   "caption": "reels/r001-wire-rope-inspection/caption.txt",
   "theme": "dark",
-  "tags": "topic:wire-rope hook:number format:reel30 source:wire-rope-rigging-and-lifting story:problem-turn-consequence-lesson",
+  "tags": "topic:wire-rope hook:consequence format:reel30 source:wire-rope-rigging-and-lifting arc:impact",
   "storyboard": [
     "HERO: the sling",
-    "1 carry        Port. Sling under the hook, red tag.             Every sling in Canada goes back once a year. By law. This one just failed.",
-    "2 travel       Down from the inspector into the office.         Two shops get the same tag. One quotes it that afternoon. The other is still filing yesterday's paper.",
-    "3 argue        22 seats, 7 fade, work slides to 4 agents.        The fast shop runs the office on software. 15 people do the work of 22.",
-    "4 zoom-to-stat Into the sling: 10 vs 16.                         Same slings. Same customers. The median keeps 10 percent. The fast shop keeps 16.",
-    "5 door         Sling at rest, tag in frame.                      Every red tag is a quote. The tag list is the customer list. Comment RIGGING."
+    "1 consequence  carry         Port, crane, sling under the hook.          Every crane in Canada stops once a year. Not for weather. For this.",
+    "2 hidden part  reveal        Rope cutaway.                               One sling. One bad strand, and the whole port waits. 300 shops live on that wait.",
+    "3 behind       travel+argue  Inspector down into the office; 22 to 15.   $1,080 a day. The paperwork costs as much. 15 not 22. They're taking the jobs.",
+    "4 dollars      zoom-to-stat  Technician and hook; stat on the sling.     $190K vs $304K. $114K a year from the same tags.",
+    "5 risk + door  carry, door   Rigging shop.                               The buyer knows which shop he's walking into. Comment RIGGING."
   ],
   "beats": [
-    {"vo": "Every sling in Canada goes back for inspection once a year. By law. This one just failed.",
-     "scene": "reels/r001-wire-rope-inspection/scenes/scene_01.png",
-     "hero": {"id": "sling", "src": "reels/r001-wire-rope-inspection/heroes/sling.png", "w": 433, "h": 1761, "x": 560, "y": 1020, "s": 0.5, "x2": 540, "y2": 990, "sway": 2.5, "bob": 12},
-     "headline": "Every sling. Back once a year. By law.", "label": "Red tag, Hamilton port", "source": "CSA B167, provincial OHS"},
-    {"vo": "The tag goes to the shop. Two shops get the same tag. One quotes it that afternoon. The other is still filing yesterday's paper.",
-     "scene": "reels/r001-wire-rope-inspection/scenes/scene_04.png",
-     "camera": {"z": 1.45, "fx": 540, "fy": 520, "z2": 1.45, "fx2": 540, "fy2": 1420},
-     "hero": {"id": "sling", "src": "reels/r001-wire-rope-inspection/heroes/sling.png", "w": 433, "h": 1761, "x": 230, "y": 560, "s": 0.34, "x2": 250, "y2": 1480, "s2": 0.3},
-     "headline": "Two shops. One tag.", "source": "Operators Fund model"},
-    {"vo": "The fast shop runs the office on software. Fifteen people do the work of twenty-two. The quote goes out the same day.",
-     "scene": "reels/r001-wire-rope-inspection/scenes/scene_03.png",
-     "diagram": {"seats": 22, "keep": 15, "agents": 4, "title": "Same work. Fewer seats."},
-     "hero": {"id": "sling", "src": "reels/r001-wire-rope-inspection/heroes/sling.png", "w": 433, "h": 1761, "x": 960, "y": 1000, "s": 0.26, "x2": 960, "y2": 980},
-     "headline": "", "source": "Operators Fund model, illustrative", "hold": 1.0},
-    {"vo": "Same slings. Same customers. The median shop keeps 10 percent. The fast shop keeps 16.",
-     "scene": "reels/r001-wire-rope-inspection/scenes/scene_05.png",
-     "hero": {"id": "sling", "src": "reels/r001-wire-rope-inspection/heroes/sling.png", "w": 433, "h": 1761, "x": 540, "y": 1000, "s": 0.5, "x2": 540, "y2": 980},
-     "camera": {"z": 1.6}, "pin": {"text": "10 vs 16", "sub": "% margin, same customers"},
-     "headline": "Same slings. 60% more profit.", "source": "Operators Fund model"},
-    {"vo": "Every red tag is a quote. The tag list is the customer list. Comment RIGGING for the report.",
-     "scene": "reels/r001-wire-rope-inspection/scenes/scene_02.png",
-     "hero": {"id": "sling", "src": "reels/r001-wire-rope-inspection/heroes/sling.png", "w": 433, "h": 1761, "x": 540, "y": 1000, "s": 0.55, "x2": 540, "y2": 985, "s2": 0.58},
-     "headline": "The tag list is the customer list.", "label": "Comment RIGGING for the report", "source": "operatorsfund.ca/perspectives", "hold": 0.6}
+    {
+      "vo": "Every crane in Canada stops once a year. Not for weather. For this.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_01.png",
+      "hero": {
+        "id": "sling",
+        "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 560,
+        "y": 1020,
+        "s": 0.5,
+        "x2": 540,
+        "y2": 990,
+        "sway": 2.5,
+        "bob": 12
+      },
+      "headline": "Every crane stops once a year. For this.",
+      "label": "Mandated inspection",
+      "source": "CSA B167, provincial OHS"
+    },
+    {
+      "vo": "One sling. One bad strand, and the whole port waits. Three hundred shops in Canada make their living on that wait.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_02.png",
+      "camera": {
+        "z": 1.15,
+        "fx": 540,
+        "fy": 820,
+        "z2": 1.45,
+        "fx2": 540,
+        "fy2": 1250
+      },
+      "headline": "One bad strand. The whole port waits.",
+      "label": "300 shops, $1.9M each",
+      "source": "ISED Canadian Industry Statistics"
+    },
+    {
+      "vo": "The inspector earns 1,080 dollars a day doing it. Here's the part nobody counts: the paperwork behind him costs the shop as much as he does.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_04.png",
+      "camera": {
+        "z": 1.45,
+        "fx": 540,
+        "fy": 520,
+        "z2": 1.45,
+        "fx2": 540,
+        "fy2": 1420
+      },
+      "hero": {
+        "id": "sling",
+        "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 230,
+        "y": 560,
+        "s": 0.34,
+        "x2": 250,
+        "y2": 1480,
+        "s2": 0.3
+      },
+      "headline": "$1,080 a day. The paperwork costs as much.",
+      "source": "Operators Fund model"
+    },
+    {
+      "vo": "The shops that fixed that run the office with fifteen people, not twenty-two. And they're taking the jobs.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_03.png",
+      "diagram": {
+        "seats": 22,
+        "keep": 15,
+        "agents": 4,
+        "title": "Same work. 15 seats, not 22."
+      },
+      "hero": {
+        "id": "sling",
+        "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 960,
+        "y": 1000,
+        "s": 0.26,
+        "x2": 960,
+        "y2": 980
+      },
+      "headline": "",
+      "source": "Operators Fund model, illustrative",
+      "hold": 0.8
+    },
+    {
+      "vo": "Same slings. Same customers. The average shop keeps 190 thousand a year. The best one keeps 304. That's 114 thousand, every year, from the same tags.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_05.png",
+      "hero": {
+        "id": "sling",
+        "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 540,
+        "y": 1000,
+        "s": 0.5,
+        "x2": 540,
+        "y2": 980
+      },
+      "camera": {
+        "z": 1.6
+      },
+      "pin": {
+        "text": "$190K vs $304K",
+        "sub": "a year, same slings"
+      },
+      "headline": "$114K a year. Same tags.",
+      "source": "Operators Fund model, 10% and 16% of $1.9M"
+    },
+    {
+      "vo": "And when the owner sells, the buyer already knows which shop he's walking into. Comment RIGGING. The report shows the whole gap.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_03.png",
+      "hero": {
+        "id": "sling",
+        "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 300,
+        "y": 1150,
+        "s": 0.4,
+        "x2": 320,
+        "y2": 1130,
+        "s2": 0.42
+      },
+      "headline": "The buyer knows which shop this is.",
+      "label": "Comment RIGGING for the report",
+      "source": "operatorsfund.ca/perspectives",
+      "hold": 0.6
+    }
   ]
 }
