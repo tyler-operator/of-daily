@@ -87,11 +87,11 @@
         "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
         "w": 433,
         "h": 1761,
-        "x": 960,
-        "y": 1000,
-        "s": 0.26,
-        "x2": 960,
-        "y2": 980
+        "x": 150,
+        "y": 1380,
+        "s": 0.3,
+        "x2": 150,
+        "y2": 1360
       },
       "headline": "",
       "source": "Operators Fund model, illustrative",
@@ -105,11 +105,11 @@
         "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
         "w": 433,
         "h": 1761,
-        "x": 540,
-        "y": 1000,
+        "x": 360,
+        "y": 980,
         "s": 0.5,
-        "x2": 540,
-        "y2": 980
+        "x2": 350,
+        "y2": 960
       },
       "camera": {
         "z": 1.6

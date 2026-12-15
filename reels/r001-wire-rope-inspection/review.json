@@ -1,0 +1,42 @@
+{
+  "slug": "r001-wire-rope-inspection",
+  "pass": true,
+  "fails": [],
+  "notes": [
+    "silent render, 54.7s on estimated timing; length check deferred to the voiced render"
+  ],
+  "duration": 54.66,
+  "frames": [
+    {
+      "t": 0.5,
+      "mean": 61.8,
+      "stddev": 46.0
+    },
+    {
+      "t": 13.67,
+      "mean": 52.4,
+      "stddev": 50.1
+    },
+    {
+      "t": 27.33,
+      "mean": 43.3,
+      "stddev": 42.2
+    },
+    {
+      "t": 41.0,
+      "mean": 71.2,
+      "stddev": 43.6
+    },
+    {
+      "t": 53.66,
+      "mean": 65.5,
+      "stddev": 58.5
+    }
+  ],
+  "audio": {
+    "silences": 1,
+    "peak_db": -Infinity
+  },
+  "contact": "reels/r001-wire-rope-inspection/review.jpg",
+  "reading_half": "open review.jpg: score repetition, decorative visuals, weak motion, shot intent, typography overreliance, continuity (0-2 each, under 7 fails); check hero in all five frames"
+}
