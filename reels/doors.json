@@ -1,0 +1,14 @@
+{
+  "RIGGING": {
+    "asset": "Wire rope, rigging and lifting (Perspectives report)",
+    "url": "https://www.operatorsfund.ca/perspectives/wire-rope-rigging-and-lifting",
+    "series": "industries",
+    "next": "If you run a rigging shop, reply with your province and I'll send the margin benchmark for your size."
+  },
+  "HARNESS": {
+    "asset": "Wire harness and cable assembly (Perspectives report)",
+    "url": "https://www.operatorsfund.ca/perspectives/wire-harness-and-cable-assembly",
+    "series": "industries",
+    "next": "If you quote harnesses by hand, reply QUOTE and I'll send the same-day quoting playbook."
+  }
+}
