@@ -32,7 +32,7 @@ PLAYER = os.path.join(ROOT, "render", "player.html")
 
 
 def build_timeline(beats, starts, durations):
-    tl = {"duration": starts[-1] + durations[-1], "bgs": [], "heroes": [], "cams": [], "texts": [], "pins": []}
+    tl = {"duration": starts[-1] + durations[-1], "bgs": [], "heroes": [], "cams": [], "texts": [], "pins": [], "diagrams": []}
     hero_idx = {}
     cam_prev = {"z": 1, "fx": 540, "fy": 960}
     for i, b in enumerate(beats):
@@ -59,10 +59,16 @@ def build_timeline(beats, starts, durations):
                 target = {"z": 1, "fx": 540, "fy": 960}
         else:
             target = {"z": 1, "fx": 540, "fy": 960}
+        if b.get("camera") and "fx" in b["camera"]:
+            target = {"z": b["camera"].get("z", 1), "fx": b["camera"]["fx"], "fy": b["camera"]["fy"]}
         tl["cams"].append(dict(cam_prev, t=t0))
         tl["cams"].append(dict(target, t=t0 + 0.9))
-        tl["cams"].append(dict(target, t=t1))
-        cam_prev = target
+        c = b.get("camera") or {}
+        end = {"z": c.get("z2", target["z"]), "fx": c.get("fx2", target["fx"]), "fy": c.get("fy2", target["fy"])}
+        tl["cams"].append(dict(end, t=t1))
+        cam_prev = end
+        if b.get("diagram"):
+            tl["diagrams"].append(dict(b["diagram"], t0=t0, t1=t1))
         if b.get("pin") and h:
             tl["pins"].append({"hero": hero_idx[h["id"]], "text": b["pin"]["text"], "sub": b["pin"].get("sub", ""),
                                "t0": t0 + 0.6, "t1": t1})

@@ -1,0 +1,119 @@
+{
+  "title": "The law sends every sling in Canada back once a year",
+  "caption": "reels/r001-wire-rope-inspection/caption.txt",
+  "theme": "dark",
+  "tags": "topic:wire-rope hook:number format:reel30 source:wire-rope-rigging-and-lifting",
+  "beats": [
+    {
+      "vo": "Every sling in Canada has to go back for inspection once a year. By law.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_01.png",
+      "hero": {
+        "id": "box",
+        "src": "reels/r001-wire-rope-inspection/heroes/container.png",
+        "w": 400,
+        "h": 440,
+        "x": 708,
+        "y": 780,
+        "s": 1.0,
+        "x2": 700,
+        "y2": 790
+      },
+      "headline": "Every sling. Back once a year. By law.",
+      "label": "Ports, cranes, mines",
+      "source": "CSA B167, provincial OHS"
+    },
+    {
+      "vo": "This is wire rope. Six strands around a core. When one strand goes, the whole sling gets a red tag.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_02.png",
+      "headline": "One bad strand. One red tag.",
+      "label": "Wire rope core",
+      "source": "Operators Fund industry library"
+    },
+    {
+      "vo": "About 300 shops in Canada do this work. The average one does 1.9 million a year.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_03.png",
+      "hero": {
+        "id": "sling",
+        "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 860,
+        "y": 1050,
+        "s": 0.26,
+        "x2": 850,
+        "y2": 1030
+      },
+      "headline": "300 shops. $1.9M each.",
+      "label": "Owner-run rigging shop",
+      "source": "ISED Canadian Industry Statistics"
+    },
+    {
+      "vo": "An inspector earns about 1,080 dollars a day on site. The office work to book it, invoice it and file it costs the shop as much as the inspector.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_04.png",
+      "hero": {
+        "id": "sling",
+        "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 300,
+        "y": 980,
+        "s": 0.34,
+        "x2": 300,
+        "y2": 1000
+      },
+      "camera": {
+        "z": 1.7
+      },
+      "pin": {
+        "text": "$1,080",
+        "sub": "a day on site"
+      },
+      "headline": "The office costs as much as the inspector.",
+      "source": "Operators Fund model"
+    },
+    {
+      "vo": "The median shop keeps 10 percent of sales. The best shop keeps 16. Same slings. Same customers.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_05.png",
+      "hero": {
+        "id": "sling",
+        "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 230,
+        "y": 1150,
+        "s": 0.3,
+        "x2": 240,
+        "y2": 1130
+      },
+      "camera": {
+        "z": 1.5
+      },
+      "pin": {
+        "text": "10 vs 16",
+        "sub": "% margin"
+      },
+      "headline": "Same slings. 60% more profit.",
+      "source": "Operators Fund model"
+    },
+    {
+      "vo": "Every failed tag is a quote. The tag list is the customer list. That's the whole business.",
+      "scene": "reels/r001-wire-rope-inspection/scenes/scene_02.png",
+      "hero": {
+        "id": "sling",
+        "src": "reels/r001-wire-rope-inspection/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 540,
+        "y": 1000,
+        "s": 0.55,
+        "x2": 540,
+        "y2": 980,
+        "s2": 0.6
+      },
+      "headline": "The tag list is the customer list.",
+      "label": "Comment RIGGING for the report",
+      "source": "operatorsfund.ca/perspectives",
+      "hold": 0.8
+    }
+  ]
+}
