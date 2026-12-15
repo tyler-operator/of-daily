@@ -18,7 +18,8 @@ for e in queue["posts"]:
         continue
     rdir = os.path.join("reels", e["slug"])
     print(f"rendering {e['slug']}")
-    r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "render_reel.py"), rdir])
+    script = "film_reel.py" if any(b.get("hero") or b.get("scene") for b in json.load(open(os.path.join(ROOT, rdir, "script.json")))["beats"]) else "render_reel.py"
+    r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", script), rdir])
     if r.returncode != 0:
         print(f"::error::render failed for {e['slug']}")
         continue

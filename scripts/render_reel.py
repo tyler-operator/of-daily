@@ -54,6 +54,13 @@ def esc(s):
 
 
 def still_html(beat, theme):
+    art, label = "", ""
+    if beat.get("scene"):
+        theme = theme + " scene"
+        art = (f'<div class="art" style="background-image:url(file://{os.path.join(ROOT, beat["scene"])})"></div>'
+               '<div class="shade"></div>')
+    if beat.get("label"):
+        label = f'<div class="label">{esc(beat["label"])}</div>'
     kicker = f'<div class="kicker">{esc(beat.get("kicker"))}</div>' if beat.get("kicker") else ""
     number = ""
     if beat.get("number"):
@@ -65,7 +72,8 @@ def still_html(beat, theme):
         html = f.read()
     return (html.replace("{{theme}}", theme).replace("{{kicker}}", kicker)
             .replace("{{number}}", number).replace("{{headline}}", headline)
-            .replace("{{body}}", body).replace("{{source}}", esc(beat.get("source"))))
+            .replace("{{body}}", body).replace("{{source}}", esc(beat.get("source")))
+            .replace("{{art}}", art).replace("{{label}}", label))
 
 
 def render_stills(beats, theme, outdir):
@@ -138,8 +146,13 @@ def write_captions(all_words, path):
     i = 0
     while i < len(all_words):
         grp = all_words[i:i + 3]
-        txt = " ".join(w for w, _, _ in grp).upper()
-        lines.append(f"Dialogue: 0,{ass_time(grp[0][1])},{ass_time(grp[-1][2])},Cap,,0,0,0,,{txt}")
+        for k, (w, s, e) in enumerate(grp):
+            end = grp[k + 1][1] if k + 1 < len(grp) else e
+            parts = []
+            for j, (w2, _, _) in enumerate(grp):
+                t = w2.upper()
+                parts.append("{\\c&HA0F04F&\\b1}" + t + "{\\c&HFFFFFF&\\b1}" if j == k else "{\\alpha&H40&}" + t + "{\\alpha&H00&}")
+            lines.append(f"Dialogue: 0,{ass_time(s)},{ass_time(end)},Cap,,0,0,0,,{' '.join(parts)}")
         i += 3
     with open(path, "w") as f:
         f.write(head + "\n".join(lines) + "\n")

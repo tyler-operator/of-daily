@@ -168,3 +168,17 @@ Same pipeline, one more media type. A reel is a folder `reels/<slug>/` with
   `topic: hook: format: source:`. The weekly performance review scores by them.
 
 Raw URLs serve files up to 100MB; keep reels under 60 seconds (about 10MB).
+
+### Continuity reels (film_reel.py)
+
+`scripts/film_reel.py reels/<slug>` films a reel from `render/player.html`: one hero
+object (a cutout PNG in `reels/<slug>/heroes/`) carried across illustrated scenes
+(`reels/<slug>/scenes/`), backgrounds dissolving behind it, the camera zooming to the
+hero for a stat pinned on it. Beat fields: `scene`, `hero {id,src,w,h,x,y,s,x2,y2,s2}`,
+`camera {z}`, `pin {text,sub}`, `headline`, `label`, `source`, `hold`. The same hero id
+in consecutive beats keeps it on screen and moves it. `render_pending_reels.py` picks
+this filmer automatically when a script has scenes or heroes.
+
+Rule: every reel has one hero object that lives the whole 30 seconds. Scenes change
+around it. Scenes are flat technical illustrations in the OF palette (dark green,
+cream, mint, grain, no text); heroes are the same, cut out with a transparent background.

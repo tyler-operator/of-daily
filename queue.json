@@ -11,7 +11,8 @@
       "caption": "reels/r001-wire-rope-inspection/caption.txt",
       "video": "reels/r001-wire-rope-inspection/r001-wire-rope-inspection.mp4",
       "tags": "topic:wire-rope hook:number format:reel30 source:wire-rope-rigging-and-lifting",
-      "_note": "prototype, rendered without voice. Set status to script to re-render with voice once ELEVENLABS secrets exist, or ready to publish as is."
+      "_note": "v1 with continuity (film_reel.py), silent. Set status ready to post as is, or script to re-render once ELEVENLABS secrets exist.",
+      "seconds": 49.4
     },
     {
       "slug": "008-wire-harness",

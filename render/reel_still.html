@@ -22,9 +22,19 @@
   .mark span { color:var(--mint); } body.light .mark span { color:var(--green); }
   .bar { position:absolute; left:0; top:0; height:14px; width:100%; background:var(--mint); }
   body.light .bar { background:var(--green); }
+  /* illustrated scene layout: full-bleed art, headline pinned to the top band */
+  body.scene .art { position:absolute; inset:0; background-size:cover; background-position:center; }
+  body.scene .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(12,42,34,0.88) 0%, rgba(12,42,34,0.55) 22%, rgba(12,42,34,0) 40%, rgba(12,42,34,0) 70%, rgba(12,42,34,0.75) 100%); }
+  body.scene .frame { justify-content:flex-start; padding:120px 96px 0; gap:24px; }
+  body.scene .headline { font-size:84px; text-shadow:0 2px 24px rgba(0,0,0,0.5); }
+  body.scene .number { font-size:150px; }
+  body.scene .body { display:none; }
+  body.scene .label { position:absolute; left:96px; bottom:560px; display:inline-flex; align-items:center; gap:18px; background:rgba(12,42,34,0.82); border:2px solid var(--mint); border-radius:8px; padding:18px 28px; font-size:40px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--cream); }
+  body.scene .label::before { content:""; width:18px; height:18px; border-radius:50%; background:var(--mint); }
 </style>
 </head>
 <body class="{{theme}}">
+  {{art}}
   <div class="bar"></div>
   <div class="frame">
     {{kicker}}
@@ -32,6 +42,7 @@
     {{headline}}
     {{body}}
   </div>
+  {{label}}
   <div class="source">{{source}}</div>
   <div class="mark">OPERATORS <span>FUND</span></div>
 </body>
