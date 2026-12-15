@@ -193,21 +193,21 @@
     },
     {
       "slug": "r003-wire-rope-ladder",
-      "title": "Every crane in Canada stops once a year",
+      "title": "Wire rope, rigging and lifting (carousel ladder, animated)",
       "media_type": "REELS",
       "status": "draft",
       "publish_at": "2026-12-16",
       "publish_slot": "17:00",
       "caption": "reels/r003-wire-rope-ladder/caption.txt",
       "video": "reels/r003-wire-rope-ladder/r003-wire-rope-ladder.mp4",
-      "tags": "topic:wire-rope hook:consequence format:reel30 source:wire-rope-rigging-and-lifting series:industries",
-      "seconds": 40.8,
+      "tags": "topic:wire-rope hook:law format:reel60 source:wire-rope-rigging-and-lifting series:industries",
+      "seconds": 56.6,
       "voice": false,
       "editor": {
         "gate1": "pass r2",
         "gate2": "pass r2"
       },
-      "note": "skill-chain build; supersedes r001 if Ty prefers. Voice key needed."
+      "note": "Built from posts/010-wire-rope. Silent until ELEVENLABS keys are set; render-reels Action refilms with voice."
     }
   ]
 }

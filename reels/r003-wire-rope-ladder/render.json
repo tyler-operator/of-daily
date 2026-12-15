@@ -1,9 +1,46 @@
 {
-  "slug": "r003-wire-rope-ladder",
-  "seconds": 40.78,
-  "beats": 5,
-  "voice": false,
-  "words": 92,
-  "video": "reels/r003-wire-rope-ladder/r003-wire-rope-ladder.mp4",
-  "mode": "film"
+  "seconds": 56.57,
+  "beats": [
+    {
+      "start": 0.0,
+      "dur": 6.465
+    },
+    {
+      "start": 6.465,
+      "dur": 7.618
+    },
+    {
+      "start": 14.083,
+      "dur": 3.772
+    },
+    {
+      "start": 17.855,
+      "dur": 6.465
+    },
+    {
+      "start": 24.32,
+      "dur": 6.465
+    },
+    {
+      "start": 30.785,
+      "dur": 5.311
+    },
+    {
+      "start": 36.095,
+      "dur": 5.695
+    },
+    {
+      "start": 41.791,
+      "dur": 6.08
+    },
+    {
+      "start": 47.871,
+      "dur": 4.157
+    },
+    {
+      "start": 52.028,
+      "dur": 4.542
+    }
+  ],
+  "voice": false
 }

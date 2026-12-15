@@ -83,6 +83,8 @@ def render_stills(beats, theme, outdir):
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": W, "height": H})
         for i, beat in enumerate(beats, 1):
+            if beat.get("still"):                 # pre-made still (e.g. a carousel slide padded to 9:16)
+                paths.append(os.path.join(ROOT, beat["still"])); continue
             hp = os.path.join(outdir, f"still_{i:02d}.html")
             png = os.path.join(outdir, f"still_{i:02d}.png")
             with open(hp, "w") as f:

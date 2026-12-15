@@ -1,41 +1,43 @@
 {
   "slug": "r003-wire-rope-ladder",
-  "pass": true,
-  "fails": [],
-  "notes": [
-    "silent render, 40.8s on estimated timing; length check deferred to the voiced render"
+  "pass": false,
+  "fails": [
+    "codec: want h264 + aac"
   ],
-  "duration": 40.78,
+  "notes": [
+    "silent render, 56.6s on estimated timing; length check deferred to the voiced render"
+  ],
+  "duration": 56.57,
   "frames": [
     {
       "t": 0.5,
-      "mean": 62.0,
-      "stddev": 46.1
+      "mean": 34.1,
+      "stddev": 26.1
     },
     {
-      "t": 10.2,
-      "mean": 49.8,
-      "stddev": 48.0
+      "t": 14.14,
+      "mean": 33.8,
+      "stddev": 22.2
     },
     {
-      "t": 20.39,
-      "mean": 43.6,
-      "stddev": 41.7
+      "t": 28.28,
+      "mean": 46.3,
+      "stddev": 47.5
     },
     {
-      "t": 30.59,
-      "mean": 71.4,
-      "stddev": 44.9
+      "t": 42.43,
+      "mean": 37.6,
+      "stddev": 32.1
     },
     {
-      "t": 39.78,
-      "mean": 65.2,
-      "stddev": 58.0
+      "t": 55.57,
+      "mean": 73.2,
+      "stddev": 68.5
     }
   ],
   "audio": {
-    "silences": 1,
-    "peak_db": -Infinity
+    "silences": 0,
+    "peak_db": null
   },
   "contact": "reels/r003-wire-rope-ladder/review.jpg",
   "reading_half": "open review.jpg: score repetition, decorative visuals, weak motion, shot intent, typography overreliance, continuity (0-2 each, under 7 fails); check hero in all five frames"

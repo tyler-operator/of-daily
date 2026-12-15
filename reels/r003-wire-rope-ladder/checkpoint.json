@@ -1,15 +1,10 @@
 {
   "stage": "queue",
-  "status": "pass",
-  "finished": "2026-12-15T23:37:17Z",
-  "rounds": {
-    "story": 2,
-    "editor": 2
-  },
+  "status": "draft",
+  "finished": "2026-12-15T23:57:36Z",
   "notes": [
-    "story r1 fail: 103 words",
-    "editor r1 fail: red tag in scene art, serif pin",
-    "mp4 re-encoded crf 24 to meet 12 MB cap",
-    "queued draft 16 Dec 17:00 UTC"
+    "rebuilt from the approved carousel 010; film_ladder.py + render/ladder.html",
+    "fonts: Inter/Lora stand-ins for Space Grotesk/Libre Caslon",
+    "gate2 fails only on missing audio (no voice key)"
   ]
 }
