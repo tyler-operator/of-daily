@@ -1,0 +1,20 @@
+{
+  "title": "The law sends every sling back once a year",
+  "caption": "reels/r001-wire-rope-inspection/caption.txt",
+  "theme": "dark",
+  "tags": "topic:wire-rope hook:number format:reel30 source:wire-rope-rigging-and-lifting",
+  "beats": [
+    {"vo": "Every crane, port and mine in Canada runs on wire rope and slings.",
+     "kicker": "Wire rope, rigging and lifting", "headline": "Every crane. Every port. Every mine.", "source": "Operators Fund industry library"},
+    {"vo": "And the law sends every one of them back for inspection once a year.",
+     "number": "1", "unit": "per year", "headline": "Mandated inspection. Every sling.", "source": "CSA B167, provincial OHS"},
+    {"vo": "About 300 shops do that work. The average one does about 1.9 million in sales.",
+     "number": "300", "unit": "shops", "headline": "Average shop: $1.9M in sales", "source": "ISED Canadian Industry Statistics"},
+    {"vo": "One inspection day earns about 1,080 dollars. The paperwork to book it, invoice it and file it costs as much as the inspector.",
+     "number": "$1,080", "unit": "a day", "headline": "The office costs as much as the inspector.", "source": "Operators Fund model"},
+    {"vo": "The median shop keeps 10 percent. The frontier shop, same slings, same customers, keeps 16.",
+     "number": "10 vs 16", "unit": "% margin", "headline": "Same slings. 60% more margin.", "source": "Operators Fund model"},
+    {"vo": "Every failed tag is a quote. The tag list is the customer list. That's the whole business.",
+     "headline": "The tag list is the customer list.", "body": "Full report: operatorsfund.ca/perspectives", "source": "Comment RIGGING for the report"}
+  ]
+}

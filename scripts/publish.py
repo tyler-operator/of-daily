@@ -110,14 +110,49 @@ def check_quota():
 
 
 def pick_entry(queue):
-    now = time.strftime("%Y-%m-%d")
+    """First entry that is ready and due. publish_at is a date; an optional
+    publish_slot "HH:MM" (UTC) holds the entry until that time on that date."""
+    today = time.strftime("%Y-%m-%d")
+    hhmm = time.strftime("%H:%M", time.gmtime())
     for e in queue["posts"]:
         if e.get("status") != "ready":
             continue
-        if e.get("publish_at") and e["publish_at"] > now:
+        day = e.get("publish_at") or today
+        if day > today:
+            continue
+        if day == today and e.get("publish_slot") and e["publish_slot"] > hhmm:
             continue
         return e
     return None
+
+
+def publish_reel(entry, caption):
+    """Reels: one container with a public video_url, then publish.
+    Meta transcodes the video inside the container; wait_ready covers it."""
+    rel = entry["video"]
+    p = os.path.join(ROOT, rel)
+    if not os.path.exists(p):
+        fail(f"missing video file: {rel}")
+    size_mb = os.path.getsize(p) / 1e6
+    if size_mb > 100:
+        fail(f"{rel} is {size_mb:.1f}MB, over the 100MB raw limit")
+    url = raw_url(rel)
+    print(f"publishing reel {entry['slug']}: {size_mb:.1f}MB, {len(caption)} char caption")
+    print(f"  video {url}")
+    check_quota()
+    if DRY_RUN:
+        print("DRY_RUN: stopping before reel container creation")
+        print("---- caption ----")
+        print(caption)
+        return None
+    params = {"media_type": "REELS", "video_url": url, "caption": caption,
+              "share_to_feed": "true"}
+    if entry.get("cover_url"):
+        params["cover_url"] = raw_url(entry["cover_url"])
+    container = post(f"{IG_USER_ID}/media", params)["id"]
+    wait_ready(container, "reel", timeout=900)
+    published = post(f"{IG_USER_ID}/media_publish", {"creation_id": container})
+    return published.get("id")
 
 
 def main():
@@ -134,6 +169,26 @@ def main():
         print("nothing ready to publish. done.")
         return
 
+    caption_path = os.path.join(ROOT, entry["caption"])
+    with open(caption_path) as f:
+        caption = f.read().strip()
+    if len(caption) > 2200:
+        fail(f"caption is {len(caption)} chars, over the 2200 limit")
+
+    if entry.get("media_type") == "REELS":
+        media_id = publish_reel(entry, caption)
+        if media_id is None:
+            return
+        print(f"published {entry['slug']} as media {media_id}")
+        entry["status"] = "published"
+        entry["published_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        entry["media_id"] = media_id
+        with open(QUEUE, "w") as f:
+            json.dump(queue, f, indent=2)
+            f.write("\n")
+        print("queue updated")
+        return
+
     slides = entry["slides"]
     if not 2 <= len(slides) <= MAX_SLIDES:
         fail(f"{entry['slug']}: carousel needs 2 to {MAX_SLIDES} slides, got {len(slides)}")
@@ -145,12 +200,6 @@ def main():
         size_mb = os.path.getsize(p) / 1e6
         if size_mb > 8:
             fail(f"{rel} is {size_mb:.1f}MB, over Meta's 8MB limit")
-
-    caption_path = os.path.join(ROOT, entry["caption"])
-    with open(caption_path) as f:
-        caption = f.read().strip()
-    if len(caption) > 2200:
-        fail(f"caption is {len(caption)} chars, over the 2200 limit")
 
     print(f"publishing {entry['slug']}: {len(slides)} slides, "
           f"{len(caption)} char caption")

@@ -148,3 +148,23 @@ real failure.
   either.
 - Images are fetched by Meta from the raw URL at container-creation time. The
   repo must stay public, or the fetch fails.
+
+## Reels
+
+Same pipeline, one more media type. A reel is a folder `reels/<slug>/` with
+`script.json` (5 to 8 beats: VO line, on-screen text, source) and `caption.txt`.
+
+- `scripts/render_reel.py reels/<slug>` renders the stills (`render/reel_still.html`,
+  Chromium), the voice (ElevenLabs, `ELEVENLABS_API_KEY` and `ELEVENLABS_VOICE_ID`;
+  without them the reel renders silent with word-timed captions), and the video
+  (ffmpeg: push-in on each still, crossfades, burned captions, optional music bed
+  from `assets/music/`). Output `reels/<slug>/<slug>.mp4`, 1080x1920, 30fps.
+- Queue entry: `media_type: "REELS"`, `status: "script"`. The `render-reels` Action
+  renders it on push and flips it to `ready` with its `video` path. `publish`
+  then posts it like a carousel (`video_url` from raw.githubusercontent.com).
+- `publish_slot: "HH:MM"` (UTC) on any entry holds it until that time; `publish`
+  runs every two hours on weekdays, so several posts a day can queue.
+- Tags live on the entry and in the caption's last line:
+  `topic: hook: format: source:`. The weekly performance review scores by them.
+
+Raw URLs serve files up to 100MB; keep reels under 60 seconds (about 10MB).

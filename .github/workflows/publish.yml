@@ -2,10 +2,11 @@ name: publish
 
 on:
   schedule:
-    # 06:55 ET (EST), 15 min after the website release task (06:40 ET), so the
-    # carousel lands after its case is live. UTC, so this moves to 07:55 ET
-    # when DST starts on Mar 8; change to "55 10 * * 1-5" then.
-    - cron: "55 11 * * 1-5"
+    # Every two hours through the Toronto day, weekdays. Each run publishes the
+    # first entry that is ready and due (publish_at date, optional publish_slot
+    # HH:MM UTC), so several carousels and reels can queue per day.
+    # 11:55 UTC is 06:55 ET, 15 min after the website release task.
+    - cron: "55 11,13,15,17,19,21,23 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:

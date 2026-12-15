@@ -2,6 +2,18 @@
   "_comment": "The publisher takes the first entry with status 'ready' whose publish_at is today or earlier. Set status to 'draft' to hold one back. 'published' entries are skipped and keep their media_id.",
   "posts": [
     {
+      "slug": "r001-wire-rope-inspection",
+      "title": "The law sends every sling back once a year",
+      "media_type": "REELS",
+      "status": "draft",
+      "publish_at": "2026-12-16",
+      "publish_slot": "17:00",
+      "caption": "reels/r001-wire-rope-inspection/caption.txt",
+      "video": "reels/r001-wire-rope-inspection/r001-wire-rope-inspection.mp4",
+      "tags": "topic:wire-rope hook:number format:reel30 source:wire-rope-rigging-and-lifting",
+      "_note": "prototype, rendered without voice. Set status to script to re-render with voice once ELEVENLABS secrets exist, or ready to publish as is."
+    },
+    {
       "slug": "008-wire-harness",
       "title": "Wire harness and cable assembly",
       "status": "published",
