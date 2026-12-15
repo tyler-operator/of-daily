@@ -1,9 +1,15 @@
 {
-  "stage": "editor",
-  "status": "round1 fail: red tag in scene art (scenes), serif pin (player)",
+  "stage": "queue",
+  "status": "pass",
+  "finished": "2026-12-15T23:37:17Z",
+  "rounds": {
+    "story": 2,
+    "editor": 2
+  },
   "notes": [
-    "scenes reused from reels/_style (no image key)",
-    "diagram seats exists",
-    "hero 0.3 to 0.5 scale, clear of people"
+    "story r1 fail: 103 words",
+    "editor r1 fail: red tag in scene art, serif pin",
+    "mp4 re-encoded crf 24 to meet 12 MB cap",
+    "queued draft 16 Dec 17:00 UTC"
   ]
 }

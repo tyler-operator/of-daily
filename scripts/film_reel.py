@@ -162,7 +162,7 @@ def main():
         fc.append(f"{''.join(amix_in)}amix=inputs={len(amix_in)}:normalize=0:duration=first[aout]")
     fc.append(f"[0:v]ass={ass}[vout]")
     cmd += ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", f"{total:.3f}",
-            "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
+            "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
     with open(os.path.join(rdir, "render.json"), "w") as f:
