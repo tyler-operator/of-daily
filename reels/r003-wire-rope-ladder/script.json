@@ -1,0 +1,122 @@
+{
+  "title": "Every crane in Canada stops once a year. Not for weather. For this.",
+  "caption": "reels/r003-wire-rope-ladder/caption.txt",
+  "theme": "dark",
+  "tags": "topic:wire-rope hook:consequence format:reel30 source:wire-rope-rigging-and-lifting series:industries",
+  "beats": [
+    {
+      "vo": "Every crane in Canada stops once a year. Not for weather. For this. Three hundred shops live on that stop.",
+      "scene": "reels/r003-wire-rope-ladder/scenes/scene_01.png",
+      "hero": {
+        "id": "sling",
+        "src": "reels/r003-wire-rope-ladder/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 560,
+        "y": 1020,
+        "s": 0.5,
+        "x2": 540,
+        "y2": 990,
+        "sway": 2.5,
+        "bob": 12
+      },
+      "headline": "Every crane stops once a year. For this.",
+      "label": "300 shops, $1.9M each",
+      "source": "ISED Canadian Industry Statistics"
+    },
+    {
+      "vo": "The inspector earns $1,080 a day. The paperwork behind him costs the shop as much as he does.",
+      "scene": "reels/r003-wire-rope-ladder/scenes/scene_04.png",
+      "camera": {
+        "z": 1.45,
+        "fx": 540,
+        "fy": 520,
+        "z2": 1.45,
+        "fx2": 540,
+        "fy2": 1420
+      },
+      "hero": {
+        "id": "sling",
+        "src": "reels/r003-wire-rope-ladder/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 230,
+        "y": 560,
+        "s": 0.34,
+        "x2": 250,
+        "y2": 1480,
+        "s2": 0.3
+      },
+      "headline": "$1,080 a day. The paperwork costs as much.",
+      "source": "Operators Fund model"
+    },
+    {
+      "vo": "The best shops fixed that. Fifteen people do the work of twenty-two. The quote goes out the same day.",
+      "scene": "reels/r003-wire-rope-ladder/scenes/scene_03.png",
+      "diagram": {
+        "seats": 22,
+        "keep": 15,
+        "agents": 4,
+        "title": "Same work. 15 seats, not 22."
+      },
+      "hero": {
+        "id": "sling",
+        "src": "reels/r003-wire-rope-ladder/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 150,
+        "y": 1380,
+        "s": 0.3,
+        "x2": 150,
+        "y2": 1360
+      },
+      "headline": "",
+      "source": "Operators Fund model, illustrative",
+      "hold": 0.8
+    },
+    {
+      "vo": "Same slings. Same customers. The median keeps $190K a year. The best keeps $304K. On the price, that's half a million.",
+      "scene": "reels/r003-wire-rope-ladder/scenes/scene_05.png",
+      "hero": {
+        "id": "sling",
+        "src": "reels/r003-wire-rope-ladder/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 360,
+        "y": 980,
+        "s": 0.5,
+        "x2": 350,
+        "y2": 960
+      },
+      "camera": {
+        "z": 1.6
+      },
+      "pin": {
+        "text": "$190K vs $304K",
+        "sub": "a year, same slings"
+      },
+      "headline": "$114K a year. $570K on the price.",
+      "source": "Operators Fund model"
+    },
+    {
+      "vo": "The shop next door already runs it this way. Comment RIGGING for the report.",
+      "scene": "reels/r003-wire-rope-ladder/scenes/scene_03.png",
+      "hero": {
+        "id": "sling",
+        "src": "reels/r003-wire-rope-ladder/heroes/sling.png",
+        "w": 433,
+        "h": 1761,
+        "x": 300,
+        "y": 1150,
+        "s": 0.4,
+        "x2": 320,
+        "y2": 1130,
+        "s2": 0.42
+      },
+      "headline": "The shop next door already does.",
+      "label": "Comment RIGGING for the report",
+      "source": "operatorsfund.ca/perspectives",
+      "hold": 0.6
+    }
+  ]
+}

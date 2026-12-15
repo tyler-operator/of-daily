@@ -1,0 +1,9 @@
+{
+  "stage": "editor",
+  "status": "round1 fail: red tag in scene art (scenes), serif pin (player)",
+  "notes": [
+    "scenes reused from reels/_style (no image key)",
+    "diagram seats exists",
+    "hero 0.3 to 0.5 scale, clear of people"
+  ]
+}

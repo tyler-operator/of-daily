@@ -1,0 +1,97 @@
+{
+  "slug": "r003-wire-rope-ladder",
+  "source": "Perspectives: wire-rope-rigging-and-lifting (live 15 Dec 2026); calendar row Tue 15 Dec",
+  "hero": {
+    "object": "the sling",
+    "why": "it hangs in the port, opens in the cutaway, sits on the shop bench, gets tagged on site: every world of the story"
+  },
+  "one_sentence": "The shop that treats every red tag as a quote keeps 60% more of the same customers' money.",
+  "ladder_rungs": [
+    2,
+    5,
+    6,
+    9,
+    10
+  ],
+  "hooks": [
+    {
+      "type": "consequence",
+      "line": "Every crane in Canada stops once a year. Not for weather. For this."
+    },
+    {
+      "type": "contrast",
+      "line": "Same slings. Same customers. One shop keeps $114K more a year."
+    },
+    {
+      "type": "question",
+      "line": "Who owns the port's next order? The shop that inspected the sling."
+    }
+  ],
+  "beats": [
+    {
+      "n": 1,
+      "rung": 2,
+      "role": "consequence",
+      "shot": "carry",
+      "t": "0-5",
+      "world": "port crane",
+      "vo": "Every crane in Canada stops once a year. Not for weather. For this. Three hundred shops live on that stop.",
+      "on_screen": "Every crane stops once a year. For this.",
+      "label": "300 shops, $1.9M each",
+      "fact": "300 shops; $1.9M average sales",
+      "source": "ISED Canadian Industry Statistics"
+    },
+    {
+      "n": 2,
+      "rung": 5,
+      "role": "costs",
+      "shot": "travel",
+      "t": "5-12",
+      "world": "inspector on site, down into the shop office",
+      "vo": "The inspector earns $1,080 a day. The paperwork behind him costs the shop as much as he does.",
+      "on_screen": "$1,080 a day. The paperwork costs as much.",
+      "fact": "$1,080 inspection day; office cost about equal to inspector wage",
+      "source": "Operators Fund model"
+    },
+    {
+      "n": 3,
+      "rung": 6,
+      "role": "best in class",
+      "shot": "argue",
+      "t": "12-19",
+      "world": "shop office",
+      "diagram": "seats",
+      "vo": "The best shops fixed that. Fifteen people do the work of twenty-two. The quote goes out the same day.",
+      "on_screen": "Same work. 15 seats, not 22.",
+      "fact": "15 of 22 seats, illustrative",
+      "source": "Operators Fund model, illustrative"
+    },
+    {
+      "n": 4,
+      "rung": 9,
+      "role": "worth",
+      "shot": "zoom-to-stat",
+      "t": "19-26",
+      "world": "technician and hook",
+      "stat": "$190K vs $304K",
+      "vo": "Same slings. Same customers. The median keeps $190K a year. The best keeps $304K. On the price, that's half a million.",
+      "on_screen": "$114K a year. $570K on the price.",
+      "fact": "10% and 16% of $1.9M; 5x on the $114K gap",
+      "source": "Operators Fund model"
+    },
+    {
+      "n": 5,
+      "rung": 10,
+      "role": "competitors",
+      "shot": "carry",
+      "t": "26-30",
+      "world": "rigging shop",
+      "vo": "The shop next door already runs it this way. Comment RIGGING for the report.",
+      "on_screen": "The shop next door already does.",
+      "label": "Comment RIGGING for the report",
+      "source": "operatorsfund.ca/perspectives"
+    }
+  ],
+  "door": "RIGGING",
+  "tags": "topic:wire-rope hook:consequence format:reel30 source:wire-rope-rigging-and-lifting series:industries"
+}
