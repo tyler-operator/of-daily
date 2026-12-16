@@ -229,6 +229,25 @@
       ],
       "published_at": "2026-12-16T02:12:42Z",
       "media_id": "18020154306004804"
+    },
+    {
+      "slug": "012-wire-rope-v3",
+      "title": "Wire rope, rigging and lifting (v3)",
+      "status": "ready",
+      "publish_at": "2026-12-15",
+      "caption": "posts/012-wire-rope-v3/caption.txt",
+      "slides": [
+        "posts/012-wire-rope-v3/rope_01.jpg",
+        "posts/012-wire-rope-v3/rope_02.jpg",
+        "posts/012-wire-rope-v3/rope_03.jpg",
+        "posts/012-wire-rope-v3/rope_04.jpg",
+        "posts/012-wire-rope-v3/rope_05.jpg",
+        "posts/012-wire-rope-v3/rope_06.jpg",
+        "posts/012-wire-rope-v3/rope_07.jpg",
+        "posts/012-wire-rope-v3/rope_08.jpg",
+        "posts/012-wire-rope-v3/rope_09.jpg",
+        "posts/012-wire-rope-v3/rope_10.jpg"
+      ]
     }
   ]
 }
