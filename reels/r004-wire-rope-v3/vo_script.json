@@ -108,6 +108,26 @@
       790,
       1240
      ]
+    },
+    {
+     "on": "on the hoist",
+     "slide": 5,
+     "show": [
+      420,
+      530
+     ],
+     "xmin": 600,
+     "pulse": true
+    },
+    {
+     "on": "front desk",
+     "slide": 5,
+     "show": [
+      700,
+      800
+     ],
+     "xmin": 600,
+     "pulse": true
     }
    ]
   },
