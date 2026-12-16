@@ -1,0 +1,106 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Space Grotesk';src:url(../assets/fonts/space-grotesk-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:'Space Grotesk';src:url(../assets/fonts/space-grotesk-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:'Space Grotesk';src:url(../assets/fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:'Libre Caslon Text';src:url(../assets/fonts/libre-caslon-text-latin-400-normal.woff2);font-style:normal}
+@font-face{font-family:'Libre Caslon Text';src:url(../assets/fonts/libre-caslon-text-latin-400-italic.woff2);font-style:italic}
+:root{--dark:#0C2A22;--cream:#F6F3EC;--mint:#4FF0A0;--on:#F1F0E8;--muted:#A8BDB2;--rule:#4A5B52;--mid:#1F4A3A;--lite:#2F7A5C;--pale:#C9D6CF;--ink:#06231A}
+html,body{margin:0;width:1080px;height:1920px;background:var(--dark);overflow:hidden;font-family:'Space Grotesk',sans-serif;color:var(--on)}
+#stage{position:absolute;inset:0}
+.slide{position:absolute;left:0;top:0;width:1080px;height:1920px;padding:200px 80px 0;box-sizing:border-box;opacity:0}
+.eyebrow{font-size:22px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between}
+.title{font-size:74px;line-height:1.08;font-weight:500;margin:34px 0 0;letter-spacing:-.01em}
+em{font-family:'Libre Caslon Text',serif;font-style:italic;color:var(--mint);font-weight:400}
+.chart{position:absolute;left:80px;top:560px;width:920px;height:720px}
+.foot{position:absolute;left:80px;right:80px;top:1300px;font-size:32px;line-height:1.4;color:var(--muted)}
+.lock{position:absolute;left:80px;top:1780px;font-size:22px;letter-spacing:.14em;color:var(--on)}
+.lock b{color:var(--mint);font-weight:500}
+.sub{font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.lblm{font-size:22px;fill:#A8BDB2;letter-spacing:.08em}
+#hero{position:absolute;left:0;top:0;width:10px;height:10px;background:var(--mint);border-radius:4px;color:var(--ink);overflow:hidden;white-space:nowrap}
+#hero .t{position:absolute;left:0;top:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#hero .n{font-size:56px;font-weight:500}
+#hero .s{font-size:22px;letter-spacing:.14em;text-transform:uppercase}
+#hero .door{align-items:flex-start;padding:80px;box-sizing:border-box;text-align:left}
+#hero .door h1{font-size:64px;margin:0;font-weight:500}
+#hero .door p{font-size:32px;margin:12px 0 0}
+#hero .door .lk{margin-top:40px;font-size:22px;letter-spacing:.14em}
+#hero .worth{font-size:140px;font-weight:500;letter-spacing:-.03em}
+#hero .worth2{font-size:30px;margin-top:10px}
+</style></head><body><div id="stage"></div><div id="hero"><div class="t" id="herot"></div></div>
+<script>
+const ease=p=>p<0?0:p>1?1:1-Math.pow(1-p,3);
+const seg=(p,a,b)=>ease((p-a)/(b-a));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const S=id=>document.getElementById(id);
+const svg=(inner,h=720)=>`<svg width="920" height="${h}" viewBox="0 0 920 ${h}">${inner}</svg>`;
+const B=[];
+function beat(b){B.push(b);const i=B.length;const s=document.createElement('div');s.className='slide';s.id='s'+i;
+  s.innerHTML=`<div class="eyebrow"><span>${b.eyebrow}</span><span>WIRE ROPE, RIGGING AND LIFTING</span></div><div class="title">${b.title}</div><div class="chart" id="c${i}"></div><div class="foot">${b.foot||''}</div><div class="lock">&#9650; OPERATORS <b>FUND</b></div>`;
+  S('stage').appendChild(s)}
+const CX=80,CY=560;
+// 1 law: bell curve, hero = frontier shade
+beat({eyebrow:'THE LAW',title:'Every sling goes back <br><em>once a year. By law.</em>',foot:'<em>Inspection is the industry.</em> 300 shops live on it.',
+ draw:(c,p)=>{const pts=[];for(let x=0;x<=920;x+=8){const u=(x-380)/170;pts.push(`${x},${520-380*Math.exp(-u*u/2)*seg(p,0,.7)}`)}
+  c.innerHTML=`<div class="sub">EBITDA MARGIN, ALL SHOPS</div>`+svg(`<path d="M${pts.join(' L')}" fill="none" stroke="#C9D6CF" stroke-width="4"/>
+  <line x1="380" y1="150" x2="380" y2="520" stroke="#A8BDB2" stroke-dasharray="8 8" opacity="${seg(p,.4,.7)}"/>
+  <text x="300" y="130" class="lblm">MEDIAN</text><text x="300" y="190" font-size="44" fill="#F1F0E8">10%</text>
+  <clipPath id="tail"><rect x="600" y="0" width="${320*seg(p,.3,.8)}" height="620"/></clipPath><path d="M${pts.join(' L')} L920,520 L0,520Z" fill="#4FF0A0" opacity=".85" clip-path="url(#tail)"/>
+  <text x="640" y="130" class="lblm" opacity="${seg(p,.6,.9)}">FRONTIER, TOP 20%</text>
+  <line x1="0" y1="521" x2="920" y2="521" stroke="#4A5B52"/><text x="0" y="570" class="lblm">0%</text><text x="860" y="570" class="lblm">30%</text>`)},
+ hero:p=>{const q=seg(p,.55,.85);return{x:CX+640,y:CY+58+150,w:160*q,h:70,r:35,html:q>.7?`<div class="n" style="font-size:40px">16%+</div>`:''}}});
+// 2 market: hero = ~300 box
+beat({eyebrow:'THE MARKET',title:'A $6.5B market. <br><em>Run by small shops.</em>',foot:'Average shop: <em>$1.9M in sales.</em>',
+ draw:(c,p)=>{const rows=[['$6.5B','GLOBAL RIGGING HARDWARE',920,'#1F4A3A'],['$2.3B','NORTH AMERICA',700,'#2F7A5C']];
+  c.innerHTML=svg(rows.map((r,i)=>{const q=seg(p,i*.3,i*.3+.4);return `<g opacity="${q}"><rect x="0" y="${i*170}" width="${r[2]*q}" height="130" rx="6" fill="${r[3]}"/>
+  <text x="${r[2]/2}" y="${i*170+70}" text-anchor="middle" font-size="56" fill="#F1F0E8" font-weight="500">${r[0]}</text><text x="${r[2]/2}" y="${i*170+108}" text-anchor="middle" class="lblm">${r[1]}</text></g>`}).join(''))},
+ hero:p=>({x:CX,y:CY+340,w:480,h:130,html:`<div class="n">~300</div><div class="s">specialist shops, Canada</div>`})});
+// 3 office: hero = office segment
+beat({eyebrow:'WHERE THE MONEY GOES',title:'<em>The office costs as much <br>as the inspector.</em>',foot:'One inspection day, about $1,080. <em>Cut the paperwork, keep the profit.</em>',
+ draw:(c,p)=>{const parts=[[18,'Inspector wage','#2F7A5C'],[7,'Truck and fuel','#4A5B52'],[3,'Tags','#A8BDB2'],[18,'Office: book, invoice, file','#4FF0A0'],[54,'Profit on the day','#C9D6CF']];let x=0;const q=seg(p,0,.75);
+  c.innerHTML=svg(parts.map((s,i)=>{const w=s[0]/100*920*q;const r=(i==3?'':`<rect x="${x}" y="80" width="${w}" height="170" fill="${s[2]}"/>`)+
+  (s[0]>=18&&i!=3?`<text x="${x+16}" y="150" font-size="36" fill="${i==4?'#06231A':'#F1F0E8'}">${s[0]}%</text>`:'')+
+  `<rect x="0" y="${330+i*52}" width="28" height="28" fill="${s[2]}" opacity="${seg(p,.5+i*.08,.7+i*.08)}"/><text x="48" y="${353+i*52}" font-size="30" fill="#A8BDB2" opacity="${seg(p,.5+i*.08,.7+i*.08)}">${s[1]} ${s[0]}%</text>`;x+=w;return r}).join(''))},
+ hero:p=>{const q=seg(p,0,.75);return{x:CX+0.28*920*q,y:CY+80,w:.18*920,h:170,r:0,html:`<div class="n" style="font-size:36px">18%</div>`}}});
+// 4 payroll: hero = frontier bar
+beat({eyebrow:'PRODUCTIVITY',title:'Frontier shops make <br><em>50% more</em> per payroll dollar.',foot:'Same inspectors. <em>Tags, plans and quoting do the rest.</em>',
+ draw:(c,p)=>{const rows=[['Small rigging shop today',2.40,'#4A5B52'],['Federal, the giant distributor',2.20,'#2F7A5C'],['Frontier shop',3.60,null]];
+  c.innerHTML=`<div class="sub">VALUE ADDED PER $1 OF PAYROLL</div>`+svg(rows.map((r,i)=>{const q=seg(p,i*.25,i*.25+.4),w=i==2?760:r[1]/3.6*760*q;
+  return `<text x="0" y="${90+i*170}" class="lblm">${r[0]}</text>`+(r[2]?`<rect x="0" y="${110+i*170}" width="${w}" height="60" fill="${r[2]}" rx="4"/>`:'')+`<text x="${w+20}" y="${153+i*170}" font-size="40" fill="${i==2?'#4FF0A0':'#F1F0E8'}" opacity="${q}">$${(r[1]*q).toFixed(2)}</text>`}).join(''))},
+ hero:p=>({x:CX,y:CY+50+450,w:760,h:60,html:''})});
+// 5 margin: hero = frontier bar
+beat({eyebrow:'MEDIAN VS FRONTIER',title:'Same slings. <br><em>60% more margin.</em>',foot:'Office -4. Floor and field +2. <em>Annual plans carry it.</em>',
+ draw:(c,p)=>{const a=seg(p,0,.5),b=seg(p,.4,.9);
+  c.innerHTML=svg(`<rect x="120" y="${560-300*a}" width="240" height="${300*a}" fill="#4A5B52"/><text x="240" y="${520-300*a}" text-anchor="middle" font-size="60" fill="#F1F0E8" opacity="${seg(p,0,.2)}">${Math.round(10*a)}%</text>
+  <text x="240" y="610" text-anchor="middle" class="lblm">MEDIAN</text><text x="680" y="${520-480}" text-anchor="middle" font-size="60" fill="#4FF0A0" opacity="${seg(p,.3,.5)}">${Math.round(16*seg(p,.3,.8))}%</text><text x="680" y="610" text-anchor="middle" class="lblm">FRONTIER</text>`)},
+ hero:p=>({x:CX+560,y:CY+560-480,w:240,h:480,html:''})});
+// 6 worth: hero becomes the number
+beat({eyebrow:'WHAT IT IS WORTH',title:'<em>On a $7M shop.</em> <br>Every year.',foot:'30% of inspector hours never billed. 35% of floor hours can go to machines.',
+ draw:(c,p)=>{c.innerHTML=''},
+ hero:p=>{const q=seg(p,0,.6),v=Math.round(560*seg(p,.2,.9));return{x:CX,y:CY,w:920,h:lerp(60,560,q),html:q>.3?`<div class="worth">$${v}K</div><div class="worth2">a year. Same slings. Same customers.</div>`:''}}});
+// 7 door
+beat({eyebrow:'',title:'',foot:'',draw:(c,p)=>{c.innerHTML=''},
+ hero:p=>{const q=seg(p,0,.5);return{x:0,y:lerp(CY,1400,q),w:1080,h:lerp(560,520,q),r:0,html:`<div class="t door"><h1>Comment <b>RIGGING</b></h1><p>and we'll send you the full report.</p><div class="lk">&#9650; OPERATORS FUND<br><span style="font-size:18px">Automate. Operate. Acquire.</span></div></div>`}}});
+
+window.setT=function(t){
+  const T=window.TL;if(!T)return;let hr=null,html='';
+  for(let i=0;i<T.length;i++){
+    const s=S('s'+(i+1)),{start,dur,vo}=T[i];
+    const p=(t-start-0.2)/(vo*0.6);
+    const inA=seg(t-start+0.45,0,0.45),outA=1-seg(t-(start+dur-0.45),0,0.45);
+    const vis=t>=start-0.45&&t<start+dur;
+    s.style.opacity=vis?Math.min(inA,outA):0;
+    s.style.transform=`translateY(${(1-inA)*120-(1-outA)*120}px)`;
+    if(vis){B[i].draw(S('c'+(i+1)),p);
+      const cur=B[i].hero(p);
+      if(t<start&&i>0){const prev=B[i-1].hero(9),k=seg(t-start+0.45,0,0.45);
+        hr={x:lerp(prev.x,cur.x,k),y:lerp(prev.y,cur.y,k),w:lerp(prev.w,cur.w,k),h:lerp(prev.h,cur.h,k),r:cur.r};html=k<.5?prev.html:cur.html}
+      else if(!(t>=start+dur-0.45&&i<T.length-1)){hr=cur;html=cur.html}}
+  }
+  const H=S('hero');if(!hr){H.style.opacity=0;return}
+  H.style.opacity=(hr.w<8||hr.h<8)?0:1;H.style.left=hr.x+'px';H.style.top=hr.y+'px';H.style.width=hr.w+'px';H.style.height=hr.h+'px';H.style.borderRadius=(hr.r??6)+'px';
+  if(S('herot').innerHTML!==html)S('herot').innerHTML=html;
+};
+</script></body></html>

@@ -207,7 +207,7 @@
         "gate1": "pass r2",
         "gate2": "pass r2"
       },
-      "note": "Built from posts/010-wire-rope. Silent until ELEVENLABS keys are set; render-reels Action refilms with voice."
+      "note": "v3: 25 cue-timed visual events on 95 words. Silent until ELEVENLABS keys; Action refilms with voice."
     }
   ]
 }

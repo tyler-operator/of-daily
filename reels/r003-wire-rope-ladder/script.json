@@ -7,31 +7,170 @@
   "beats": [
     {
       "id": "law",
-      "vo": "The law sends every sling in Canada back for inspection once a year."
+      "vo": "The law sends every sling in Canada back for inspection once a year.",
+      "cues": [
+        {
+          "on": "The law",
+          "id": "curve",
+          "do": "draw curve"
+        },
+        {
+          "on": "every sling",
+          "id": "median",
+          "do": "median line, 10%"
+        },
+        {
+          "on": "back for",
+          "id": "tail",
+          "do": "shade frontier tail"
+        },
+        {
+          "on": "once a year",
+          "id": "pill",
+          "do": "16%+ pill pops"
+        }
+      ]
     },
     {
       "id": "market",
-      "vo": "About 300 small shops do it. 1.9 million each."
+      "vo": "About 300 small shops do it. 1.9 million each.",
+      "cues": [
+        {
+          "on": "About 300",
+          "id": "box",
+          "do": "300-shops box lands"
+        },
+        {
+          "on": "small shops",
+          "id": "rows",
+          "do": "$6.5B and $2.3B rows draw above"
+        },
+        {
+          "on": "1.9 million",
+          "id": "avg",
+          "do": "$1.9M counts in the box"
+        }
+      ]
     },
     {
       "id": "office",
-      "vo": "One inspection day earns 1,080 dollars. The office behind it costs as much as the inspector."
+      "vo": "One inspection day earns 1,080 dollars. The office behind it costs as much as the inspector.",
+      "cues": [
+        {
+          "on": "One inspection",
+          "id": "day",
+          "do": "day bar draws grey"
+        },
+        {
+          "on": "1,080",
+          "id": "earn",
+          "do": "$1,080 counts above the bar"
+        },
+        {
+          "on": "The office",
+          "id": "office",
+          "do": "office segment turns mint, bracket OFFICE 18%"
+        },
+        {
+          "on": "costs as much",
+          "id": "same",
+          "do": "bracket INSPECTOR 18% under inspector segment"
+        },
+        {
+          "on": "as the inspector",
+          "id": "equals",
+          "do": "equals sign between brackets, profit dims"
+        }
+      ]
     },
     {
       "id": "payroll",
-      "vo": "The best shops make 50 percent more per payroll dollar. Same inspectors. Tags, plans and quoting do the rest."
+      "vo": "The best shops make 50 percent more per payroll dollar. Same inspectors. Tags, plans and quoting do the rest.",
+      "cues": [
+        {
+          "on": "The best",
+          "id": "bars",
+          "do": "grey bars $2.40 and $2.20 draw"
+        },
+        {
+          "on": "50 percent",
+          "id": "frontier",
+          "do": "mint bar extends to $3.60, +50% bracket"
+        },
+        {
+          "on": "Same inspectors",
+          "id": "people",
+          "do": "row of inspector icons, same count both sides"
+        },
+        {
+          "on": "Tags, plans",
+          "id": "tools",
+          "do": "three chips TAGS PLANS QUOTING"
+        }
+      ]
     },
     {
       "id": "margin",
-      "vo": "Same slings. Same customers. The median shop keeps 10 percent. The frontier keeps 16."
+      "vo": "Same slings. Same customers. The median shop keeps 10 percent. The frontier keeps 16.",
+      "cues": [
+        {
+          "on": "Same slings",
+          "id": "slings",
+          "do": "row of sling icons over both columns"
+        },
+        {
+          "on": "Same customers",
+          "id": "customers",
+          "do": "row of customer tags"
+        },
+        {
+          "on": "The median",
+          "id": "median",
+          "do": "left bar rises, 10% counts"
+        },
+        {
+          "on": "The frontier",
+          "id": "frontier",
+          "do": "right bar rises past, 16% counts, +60% bracket"
+        }
+      ]
     },
     {
       "id": "worth",
-      "vo": "That is 560 thousand dollars a year, sitting in the office and on the floor."
+      "vo": "That is 560 thousand dollars a year, sitting in the office and on the floor.",
+      "cues": [
+        {
+          "on": "That is",
+          "id": "number",
+          "do": "$560K counts"
+        },
+        {
+          "on": "in the office",
+          "id": "office",
+          "do": "bracket left: $400K office, 30% of inspector hours never billed"
+        },
+        {
+          "on": "on the floor",
+          "id": "floor",
+          "do": "bracket right: $160K floor, 35% of floor hours to machines"
+        }
+      ]
     },
     {
       "id": "door",
-      "vo": "Comment RIGGING and we'll send you the full report."
+      "vo": "Comment RIGGING and we'll send you the full report.",
+      "cues": [
+        {
+          "on": "Comment",
+          "id": "door",
+          "do": "door slides in"
+        },
+        {
+          "on": "full report",
+          "id": "report",
+          "do": "report card slides up"
+        }
+      ]
     }
   ],
   "renderer": "film_ladder",

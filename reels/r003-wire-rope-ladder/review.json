@@ -11,28 +11,28 @@
   "frames": [
     {
       "t": 0.5,
-      "mean": 34.2,
-      "stddev": 26.3
+      "mean": 34.1,
+      "stddev": 25.9
     },
     {
       "t": 10.67,
-      "mean": 36.2,
-      "stddev": 29.8
+      "mean": 33.3,
+      "stddev": 22.7
     },
     {
       "t": 21.33,
-      "mean": 39.5,
-      "stddev": 35.8
+      "mean": 39.7,
+      "stddev": 36.0
     },
     {
       "t": 32.0,
-      "mean": 40.3,
-      "stddev": 38.1
+      "mean": 35.6,
+      "stddev": 28.7
     },
     {
       "t": 41.67,
-      "mean": 70.2,
-      "stddev": 66.9
+      "mean": 67.0,
+      "stddev": 65.0
     }
   ],
   "audio": {

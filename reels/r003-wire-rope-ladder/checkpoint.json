@@ -1,7 +1,7 @@
 {
   "stage": "queue",
   "status": "draft",
-  "finished": "2026-12-16T00:32:34Z",
+  "finished": "2026-12-16T00:47:50Z",
   "rounds": 5,
   "notes": [
     "r1: hook first, 7 beats, biggest number before door, brand fonts, captions under chart with number big",
@@ -9,6 +9,7 @@
     "r3: hero arrives full size at every hand-off (no collapse), counters fade with count",
     "r4: beat 1 motion in first seconds, 0% labels fade in",
     "r5: frontier tail shaded in the curve, pill hero carries 16%+ down to the 300 box",
-    "gate2 fails only on missing audio until voice key"
+    "gate2 fails only on missing audio until voice key",
+    "v3: cues in script.json, one visual event per phrase (25 events / 95 words), filmer resolves cue times from word timing"
   ]
 }

@@ -15,7 +15,7 @@ from render_reel import tts, fake_words, write_captions, EL_KEY, EL_VOICE, ROOT,
 import re
 def _t(x):
     h=int(x//3600); m=int(x%3600//60); sec=x%60; return f"{h}:{m:02d}:{sec:05.2f}"
-def write_ladder_captions(words, path):
+def write_ladder_captions(words, path, late_from=None):
     # chunks of up to 4 words, shown together; active word mint; numbers big. Sits under the chart.
     head=("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\n\n[V4+ Styles]\n"
       "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
@@ -35,7 +35,8 @@ def write_ladder_captions(words, path):
                 col="&H00A0F04F&" if j==k else "&H00ECF0F1&"
                 parts.append("{\\c"+col+("\\fs96" if big else "\\fs64")+"}"+w2.upper())
             end = e
-            lines.append(f"Dialogue: 0,{_t(s)},{_t(end)},Cap,,0,0,0,,{{\\pos(540,1560)}}"+" ".join(parts))
+            py = 1250 if (late_from is not None and s >= late_from) else 1560
+            lines.append(f"Dialogue: 0,{_t(s)},{_t(end)},Cap,,0,0,0,,{{\\pos(540,{py})}}"+" ".join(parts))
     open(path,"w").write(head+"\n".join(lines)+"\n")
 
 PAGE = os.path.join(ROOT, "render", "ladder.html")
@@ -56,7 +57,15 @@ def main():
             words, vo_len = fake_words(b["vo"])
         dur = CHART * 0.4 + vo_len + 0.4
         words_all += [(w, t + CHART * 0.4 + s, t + CHART * 0.4 + e) for w, s, e in words]
-        tl.append({"start": round(t, 3), "dur": round(dur, 3), "vo": round(vo_len, 3)}); t += dur
+        cues = {}
+        norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+        wn = [norm(w) for w, _, _ in words]
+        for c in b.get("cues", []):
+            tgt = [norm(x) for x in c["on"].split()]
+            idx = next((k for k in range(len(wn)) if wn[k:k+len(tgt)] == tgt), None)
+            if idx is None: print("cue not found:", c["on"]); idx = 0
+            cues[c["id"]] = round(t + CHART * 0.4 + words[idx][1], 3)
+        tl.append({"start": round(t, 3), "dur": round(dur, 3), "vo": round(vo_len, 3), "cues": cues}); t += dur
     total = t
     from playwright.sync_api import sync_playwright
     fdir = os.path.join(work, "frames"); os.makedirs(fdir, exist_ok=True)
@@ -70,7 +79,7 @@ def main():
             pg.evaluate("t => window.setT(t)", k / FPS)
             pg.screenshot(path=os.path.join(fdir, f"f{k:05d}.jpg"), type="jpeg", quality=88)
         br.close()
-    ass = os.path.join(work, "captions.ass"); write_ladder_captions(words_all, ass)
+    ass = os.path.join(work, "captions.ass"); write_ladder_captions(words_all, ass, late_from=tl[-1]["start"])
     out = os.path.join(rdir, f"{slug}.mp4")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(fdir, "f%05d.jpg")]
     fc = []
