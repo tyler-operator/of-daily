@@ -1,10 +1,14 @@
 {
   "stage": "queue",
   "status": "draft",
-  "finished": "2026-12-15T23:57:36Z",
+  "finished": "2026-12-16T00:32:34Z",
+  "rounds": 5,
   "notes": [
-    "rebuilt from the approved carousel 010; film_ladder.py + render/ladder.html",
-    "fonts: Inter/Lora stand-ins for Space Grotesk/Libre Caslon",
-    "gate2 fails only on missing audio (no voice key)"
+    "r1: hook first, 7 beats, biggest number before door, brand fonts, captions under chart with number big",
+    "r2: charts grow on the words (p over 60% of VO), caption hand-off fixed, sliver hidden, pads trimmed",
+    "r3: hero arrives full size at every hand-off (no collapse), counters fade with count",
+    "r4: beat 1 motion in first seconds, 0% labels fade in",
+    "r5: frontier tail shaded in the curve, pill hero carries 16%+ down to the 300 box",
+    "gate2 fails only on missing audio until voice key"
   ]
 }

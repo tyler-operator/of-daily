@@ -6,35 +6,37 @@
   "tags": "topic:wire-rope hook:law format:reel30 source:wire-rope-rigging-and-lifting series:industries",
   "beats": [
     {
-      "vo": "Wire rope, rigging and lifting. The law sends every sling back once a year."
+      "id": "law",
+      "vo": "The law sends every sling in Canada back for inspection once a year."
     },
     {
-      "vo": "A six and a half billion dollar market. In Canada, about 300 small shops, 1.9 million each."
+      "id": "market",
+      "vo": "About 300 small shops do it. 1.9 million each."
     },
     {
-      "vo": "166 million of new demand by 2030."
+      "id": "office",
+      "vo": "One inspection day earns 1,080 dollars. The office behind it costs as much as the inspector."
     },
     {
-      "vo": "Six steps. Every failed tag is a quote. The inspection sells the next order."
+      "id": "payroll",
+      "vo": "The best shops make 50 percent more per payroll dollar. Same inspectors. Tags, plans and quoting do the rest."
     },
     {
-      "vo": "The office costs as much as the inspector. Cut the paperwork, keep the profit."
+      "id": "margin",
+      "vo": "Same slings. Same customers. The median shop keeps 10 percent. The frontier keeps 16."
     },
     {
-      "vo": "Frontier shops make 50 percent more per payroll dollar. Same inspectors."
+      "id": "worth",
+      "vo": "That is 560 thousand dollars a year, sitting in the office and on the floor."
     },
     {
-      "vo": "560 thousand a year sits in the office and on the floor."
-    },
-    {
-      "vo": "310 million of sales sits in 290 owner-run shops. Room for 14 platforms."
-    },
-    {
-      "vo": "Same slings. Same customers. 60 percent more margin."
-    },
-    {
+      "id": "door",
       "vo": "Comment RIGGING and we'll send you the full report."
     }
   ],
-  "renderer": "film_ladder"
+  "renderer": "film_ladder",
+  "hooks_b_c": [
+    "One sling. One bad strand. The whole port waits.",
+    "Same slings. Same customers. One shop keeps 60 percent more."
+  ]
 }

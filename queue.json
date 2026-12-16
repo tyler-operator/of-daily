@@ -193,15 +193,15 @@
     },
     {
       "slug": "r003-wire-rope-ladder",
-      "title": "Wire rope, rigging and lifting (carousel ladder, animated)",
+      "title": "Every sling goes back once a year. By law.",
       "media_type": "REELS",
       "status": "draft",
       "publish_at": "2026-12-16",
       "publish_slot": "17:00",
       "caption": "reels/r003-wire-rope-ladder/caption.txt",
       "video": "reels/r003-wire-rope-ladder/r003-wire-rope-ladder.mp4",
-      "tags": "topic:wire-rope hook:law format:reel60 source:wire-rope-rigging-and-lifting series:industries",
-      "seconds": 56.6,
+      "tags": "topic:wire-rope hook:law format:reel40 source:wire-rope-rigging-and-lifting series:industries",
+      "seconds": 42.7,
       "voice": false,
       "editor": {
         "gate1": "pass r2",
