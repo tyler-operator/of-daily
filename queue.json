@@ -208,6 +208,25 @@
         "gate2": "pass r2"
       },
       "note": "v4 scene film: 20 phrases, 20 shots, 5 scenes, camera per phrase. Silent until ELEVENLABS keys."
+    },
+    {
+      "slug": "011-wire-rope-v2",
+      "title": "Wire rope, rigging and lifting (v2)",
+      "status": "ready",
+      "publish_at": "2026-12-15",
+      "caption": "posts/011-wire-rope-v2/caption.txt",
+      "slides": [
+        "posts/011-wire-rope-v2/rope_01.jpg",
+        "posts/011-wire-rope-v2/rope_02.jpg",
+        "posts/011-wire-rope-v2/rope_03.jpg",
+        "posts/011-wire-rope-v2/rope_04.jpg",
+        "posts/011-wire-rope-v2/rope_05.jpg",
+        "posts/011-wire-rope-v2/rope_06.jpg",
+        "posts/011-wire-rope-v2/rope_07.jpg",
+        "posts/011-wire-rope-v2/rope_08.jpg",
+        "posts/011-wire-rope-v2/rope_09.jpg",
+        "posts/011-wire-rope-v2/rope_10.jpg"
+      ]
     }
   ]
 }
