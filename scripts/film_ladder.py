@@ -15,7 +15,7 @@ from render_reel import tts, fake_words, write_captions, EL_KEY, EL_VOICE, ROOT,
 import re
 def _t(x):
     h=int(x//3600); m=int(x%3600//60); sec=x%60; return f"{h}:{m:02d}:{sec:05.2f}"
-def write_ladder_captions(words, path, late_from=None):
+def write_ladder_captions(words, path, late_from=None, top=False):
     # chunks of up to 4 words, shown together; active word mint; numbers big. Sits under the chart.
     head=("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\n\n[V4+ Styles]\n"
       "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
@@ -33,9 +33,9 @@ def write_ladder_captions(words, path, late_from=None):
             for j,(w2,_,_) in enumerate(ch):
                 big=bool(re.search(r"[\d$%]", w2))
                 col="&H00A0F04F&" if j==k else "&H00ECF0F1&"
-                parts.append("{\\c"+col+("\\fs96" if big else "\\fs64")+"}"+w2.upper())
+                parts.append("{\\c"+col+(("\\fs72" if big else "\\fs48") if top else ("\\fs96" if big else "\\fs64"))+"}"+w2.upper())
             end = e
-            py = 1250 if (late_from is not None and s >= late_from) else 1560
+            py = 150 if top else (1250 if (late_from is not None and s >= late_from) else 1560)
             lines.append(f"Dialogue: 0,{_t(s)},{_t(end)},Cap,,0,0,0,,{{\\pos(540,{py})}}"+" ".join(parts))
     open(path,"w").write(head+"\n".join(lines)+"\n")
 

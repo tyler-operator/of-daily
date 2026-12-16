@@ -1,0 +1,97 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Space Grotesk';src:url(../assets/fonts/space-grotesk-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:'Space Grotesk';src:url(../assets/fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:'Libre Caslon Text';src:url(../assets/fonts/libre-caslon-text-latin-400-italic.woff2);font-style:italic}
+:root{--dark:#0C2A22;--mint:#4FF0A0;--on:#F1F0E8;--muted:#A8BDB2;--ink:#06231A}
+html,body{margin:0;width:1080px;height:1920px;background:var(--dark);overflow:hidden;font-family:'Space Grotesk',sans-serif;color:var(--on)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#bgA,#bgB{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+#shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,42,34,.55) 0%,rgba(12,42,34,0) 30%,rgba(12,42,34,0) 55%,rgba(12,42,34,.88) 100%)}
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#ui{position:absolute;inset:0;pointer-events:none}
+.big{position:absolute;left:80px;right:80px;font-size:96px;line-height:1.02;font-weight:500;letter-spacing:-.02em;text-shadow:0 6px 40px rgba(0,0,0,.5)}
+.big em{font-family:'Libre Caslon Text',serif;font-style:italic;color:var(--mint);font-weight:400}
+.num{position:absolute;font-size:200px;font-weight:700;letter-spacing:-.04em;color:var(--mint);line-height:1;text-shadow:0 10px 60px rgba(0,0,0,.6)}
+.sub{position:absolute;font-size:28px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.tag{position:absolute;width:70px;height:40px;background:var(--mint);border-radius:6px;color:var(--ink);font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center;letter-spacing:.1em}
+.lock{position:absolute;left:80px;top:1800px;font-size:22px;letter-spacing:.14em;color:var(--on)}
+.lock b{color:var(--mint);font-weight:500}
+.pane{position:absolute;top:0;width:540px;height:1920px;overflow:hidden}
+.pane img{position:absolute;width:1080px;height:1920px}
+.bar{position:absolute;bottom:0;height:28px;background:var(--mint)}
+.chip{position:absolute;height:72px;padding:0 34px;border:3px solid var(--mint);border-radius:36px;color:var(--mint);font-size:28px;letter-spacing:.14em;display:flex;align-items:center;background:rgba(12,42,34,.7)}
+.door{position:absolute;left:0;right:0;bottom:0;height:560px;background:var(--mint);color:var(--ink);padding:80px;box-sizing:border-box}
+.door h1{font-size:72px;margin:0;font-weight:500}.door p{font-size:34px;margin:14px 0 0}.door .lk{margin-top:44px;font-size:22px;letter-spacing:.14em}
+.card{position:absolute;right:80px;bottom:60px;width:260px;height:320px;background:var(--dark);border-radius:10px;color:var(--on);padding:26px;box-sizing:border-box;font-size:20px;line-height:1.4}
+.card b{display:block;color:var(--mint);font-size:20px;letter-spacing:.1em;margin-bottom:10px}
+.person{position:absolute;width:60px;height:90px}
+.person i{position:absolute;left:18px;top:0;width:24px;height:24px;border-radius:50%;background:var(--on)}
+.person b{position:absolute;left:6px;top:30px;width:48px;height:50px;border-radius:24px 24px 4px 4px;background:var(--on)}
+</style></head><body>
+<div id="cam"><img id="bgA"><img id="bgB"><div id="shade"></div><div id="world"></div></div>
+<div id="ui"></div>
+<script>
+const ease=p=>p<0?0:p>1?1:1-Math.pow(1-p,3);
+const io=p=>p<0?0:p>1?1:p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+const seg=(p,a,b)=>ease((p-a)/(b-a));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const S=id=>document.getElementById(id);
+const SC=i=>`../reels/r003-wire-rope-ladder/scenes/scene_0${i}.png`;
+const SL=`../reels/r003-wire-rope-ladder/heroes/sling.png`;
+let NOW=0;const sling=(x,y,h,o=1,extra='')=>`<img src="${SL}" style="position:absolute;left:${x}px;top:${y}px;height:${h}px;opacity:${o};transform:rotate(${1.2*Math.sin(NOW*1.7+x)}deg);transform-origin:50% 0;${extra}">`;
+const big=(html,top,o=1,dy=0)=>`<div class="big" style="top:${top}px;opacity:${o};transform:translateY(${dy}px)">${html}</div>`;
+const num=(s,x,y,o=1)=>`<div class="num" style="left:${x}px;top:${y}px;opacity:${o}">${s}</div>`;
+const sub=(s,x,y,o=1)=>`<div class="sub" style="left:${x}px;top:${y}px;opacity:${o}">${s}</div>`;
+const people=(n,x,y,q,gap=70)=>Array.from({length:n},(_,k)=>`<div class="person" style="left:${x+k*gap}px;top:${y}px;opacity:${seg(q,k/n*.5,k/n*.5+.5)}"><i></i><b></b></div>`).join('');
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+// cam: [z,fx,fy] focus point in world coords shown at screen centre
+const SHOTS={
+ p1:{bg:1,cam:p=>[lerp(1,1.3,io(p)),lerp(540,700,io(p)),lerp(960,1000,io(p))],ui:p=>big('Every sling in Canada <br><em>goes back.</em>',1380,seg(p,.1,.4))},
+ p2:{bg:0,cam:p=>[1,540,960],world:p=>sling(360,lerp(-200,100,ease(p*1.6)),1250)+`<div class="tag" style="left:420px;top:${lerp(60,360,seg(p,.45,.7))}px;opacity:${seg(p,.4,.6)};transform:rotate(-12deg)">INSPECT</div>`,
+     ui:p=>big('<em>every</em> sling',1440,seg(p,.2,.5))},
+ p3:{bg:0,cam:p=>[1,540,960],world:p=>{const n=12,q=ease(p*1.2);let h='';for(let k=0;k<n;k++){const x=lerp(330,40+k*85,q),hh=lerp(1500,420,q);h+=sling(x,lerp(120,700,q),hh,1)+`<div class="tag" style="left:${x+12}px;top:${lerp(360,1150,q)}px;width:48px;height:28px;font-size:13px;opacity:${seg(p,.3+k*.05,.4+k*.05)}">OK</div>`}return h},
+     ui:p=>big('<em>once a year.</em> By law.',1380,seg(p,.3,.6))+sub('12 MONTHS, 12 SLINGS',80,1320,seg(p,.5,.8))},
+ p4:{bg:3,cam:p=>[1,540,960],world:p=>{const q=ease(p*1.3),size=lerp(1080,54,q);return `<div style="position:absolute;left:0;top:0;width:1080px;height:1440px;background:url(${SC(3)});background-size:${size}px ${size*96/54}px;background-position:0 0"></div><div style="position:absolute;left:0;top:1440px;width:1080px;height:480px;background:#0C2A22"></div>`},
+     ui:p=>num(fmt(300*seg(p,.1,.6)),80,1480,seg(p,.1,.3))+sub('SHOPS IN CANADA, 20 x 15',80,1700,seg(p,.3,.5))},
+ p5:{bg:3,cam:p=>[lerp(1,1.35,io(p)),540,lerp(960,1050,io(p))],ui:p=>num('$1.9M',80,1380,seg(p,.1,.4))+sub('IN SALES, EACH, ON AVERAGE',80,1600,seg(p,.3,.5))},
+ p6:{bg:4,cam:p=>[lerp(1.2,1.4,io(p)),540,lerp(700,620,io(p))],ui:p=>big('<em>One</em> inspection day.',1380,seg(p,.1,.4))},
+ p7:{bg:4,cam:p=>[1.4,540,620],ui:p=>{const q=seg(p,0,.8),n=12;let h='';for(let k=0;k<n;k++)h+=`<div style="position:absolute;left:760px;top:${1200-k*34}px;width:220px;height:28px;background:#4FF0A0;border-radius:4px;opacity:${seg(q,k/n,k/n+.15)}"></div>`;return h+num('$'+fmt(1080*q),80,1240,seg(p,.05,.3))+sub('EARNED',80,1460,seg(p,.3,.5))}},
+ p8:{bg:4,cam:p=>[1.4,540,lerp(620,1350,io(p))],ui:p=>big('The <em>office</em> behind him.',1500,seg(p,.4,.7))},
+ p9:{bg:0,cam:p=>[1,540,960],ui:p=>{const q=seg(p,.1,.7);return `<div class="pane" style="left:0"><img src="${SC(4)}" style="left:-486px;top:-100px;transform:scale(1.4);transform-origin:0 0"></div><div class="pane" style="left:540px"><img src="${SC(4)}" style="left:-486px;top:-1290px;transform:scale(1.4);transform-origin:0 0"></div>
+   <div style="position:absolute;left:538px;top:0;width:4px;height:1920px;background:#0C2A22"></div>
+   <div class="bar" style="left:${540-500*q}px;width:${500*q}px;bottom:420px"></div><div class="bar" style="left:544px;width:${500*q}px;bottom:420px"></div>
+   ${sub('INSPECTOR',80,1420,q)}${sub('OFFICE',620,1420,q)}${big('<em>Costs the same.</em>',1500,seg(p,.6,.9))}`}},
+ p10:{bg:5,cam:p=>[lerp(1.5,1.6,io(p)),740,820],ui:p=>{const q=seg(p,.1,.8);return num('$'+(lerp(2.40,3.60,q)).toFixed(2),240,1240,seg(p,.05,.25))+sub('VALUE PER PAYROLL DOLLAR',240,1460,seg(p,.2,.4))+`<div class="big" style="left:240px;top:1540px;opacity:${seg(p,.6,.9)}"><em>+50%</em> at the best.</div>`}},
+ p11:{bg:5,cam:p=>[1.6,740,820],ui:p=>`<div style="position:absolute;left:80px;top:1140px;transform:scale(1.6);transform-origin:0 0">${people(4,0,0,p,70)}<div style="position:absolute;left:290px;top:20px;font-size:48px;color:#4FF0A0;opacity:${seg(p,.4,.6)}">=</div>${people(4,340,0,seg(p,.4,1),70)}</div>`+sub('TODAY',80,1330,p)+sub('FRONTIER',624,1330,seg(p,.4,1))+big('<em>Same</em> inspectors.',1480,seg(p,.3,.6))},
+ p12:{bg:5,cam:p=>[lerp(1.6,1.8,io(p)),740,lerp(820,900,io(p))],ui:p=>['TAGS','PLANS','QUOTING'].map((t,k)=>`<div class="chip" style="left:80px;top:${1180+k*96}px;opacity:${seg(p,k*.2,k*.2+.3)};transform:translateX(${(1-seg(p,k*.2,k*.2+.3))*-60}px)">${t}</div>`).join('')+big('do the rest.',1500,seg(p,.6,.9))},
+ p13:{bg:0,cam:p=>[1,540,960],world:p=>sling(200,lerp(-300,140,ease(p*1.5)),700)+sling(720,lerp(-300,140,ease(p*1.5-.1)),700),
+     ui:p=>Array.from({length:10},(_,k)=>`<div class="tag" style="left:${80+k*94}px;top:1000px;width:70px;height:30px;font-size:12px;background:#4A5B52;color:#F1F0E8;opacity:${seg(p,.4+k*.04,.5+k*.04)}">CUST</div>`).join('')+big('Same slings. <br>Same customers.',1300,seg(p,.2,.5))},
+ p14:{bg:0,cam:p=>[1,540,960],world:p=>sling(200,140,700)+sling(720,140,700),ui:p=>{const q=seg(p,.1,.8);return `<div class="bar" style="left:120px;width:300px;height:${300*q}px;bottom:300px;background:#4A5B52"></div>`+num(Math.round(10*q)+'%',120,lerp(1400,1110,q),seg(p,.1,.3))+sub('MEDIAN KEEPS',120,1640,q)}},
+ p15:{bg:0,cam:p=>[1,540,960],world:p=>sling(200,140,700)+sling(720,140,700),ui:p=>{const q=seg(p,.1,.8);return `<div class="bar" style="left:120px;width:300px;height:300px;bottom:300px;background:#4A5B52"></div><div class="bar" style="left:660px;width:300px;height:${480*q}px;bottom:300px"></div>`+num('10%',120,1110,1)+sub('MEDIAN',120,1640,1)+num(Math.round(16*q)+'%',660,lerp(1400,930,q),seg(p,.1,.3))+sub('FRONTIER',660,1640,q)+`<div class="big" style="left:400px;top:1000px;right:auto;font-size:72px;opacity:${seg(p,.7,.95)}"><em>+60%</em></div>`}},
+ p16:{bg:3,cam:p=>[lerp(1.1,1.3,io(p)),540,960],ui:p=>num('$'+fmt(560*seg(p,.1,.8))+'K',80,1340,seg(p,.05,.25))+sub('A YEAR. SAME SLINGS. SAME CUSTOMERS.',80,1560,seg(p,.4,.6))},
+ p17:{bg:4,cam:p=>[1.4,540,lerp(1500,1350,io(p))],ui:p=>num('$400K',80,1180,seg(p,.1,.4))+sub('IN THE OFFICE',80,1400,seg(p,.3,.5))+big('30% of hours <em>never billed.</em>',1480,seg(p,.5,.8))},
+ p18:{bg:3,cam:p=>[1.3,540,lerp(1100,1250,io(p))],ui:p=>num('$160K',80,1180,seg(p,.1,.4))+sub('ON THE FLOOR',80,1400,seg(p,.3,.5))+big('35% of floor hours <em>to machines.</em>',1480,seg(p,.5,.8))},
+ p19:{nolock:1,bg:3,cam:p=>[1.3,540,1250],ui:p=>`<div class="door" style="transform:translateY(${(1-seg(p,0,.5))*560}px)"><h1>Comment <b>RIGGING</b></h1><p>and we'll send you the full report.</p><div class="lk">&#9650; OPERATORS FUND<br><span style="font-size:18px">Automate. Operate. Acquire.</span></div></div>`},
+ p20:{nolock:1,bg:3,cam:p=>[1.3,540,1250],ui:p=>`<div class="door"><h1>Comment <b>RIGGING</b></h1><p>and we'll send you the full report.</p><div class="lk">&#9650; OPERATORS FUND<br><span style="font-size:18px">Automate. Operate. Acquire.</span></div><div class="card" style="transform:translateY(${(1-seg(p,0,.5))*400}px)"><b>WIRE ROPE, RIGGING AND LIFTING</b>Market, how it works, where the money goes, the frontier, the roll-up. 10 pages.</div></div>`},
+};
+let PH=[];window.setPhrases=ph=>{PH=ph};
+let lastBg=0;
+window.setT=function(t){NOW=t;
+  let i=PH.findIndex(p=>t>=p.start&&t<p.end);if(i<0)i=t<PH[0].start?0:PH.length-1;
+  const ph=PH[i],sh=SHOTS[ph.id],p=(t-ph.start)/(ph.end-ph.start);
+  const [z,fx,fy]=sh.cam(p);
+  S('cam').style.transform=`translate(${540-fx*z}px,${960-fy*z}px) scale(${z})`;
+  // background with dissolve at beat changes
+  const A=S('bgA'),B=S('bgB');
+  if(sh.bg){A.src=SC(sh.bg);A.style.opacity=1}else{A.style.opacity=0}
+  const prev=i>0?SHOTS[PH[i-1].id]:null;
+  if(prev&&prev.bg&&prev.bg!==sh.bg&&p<0.35){B.src=SC(prev.bg);B.style.opacity=1-seg(p,0,.35)}else{B.style.opacity=0}
+  S('shade').style.opacity=sh.bg?1:0;
+  S('world').innerHTML=sh.world?sh.world(p):'';
+  const fadeIn=seg(t-ph.start,0,0.25),fadeOut=ph.last_in_beat?1-seg(t-(ph.end-0.3),0,0.3):1;
+  S('ui').innerHTML=(sh.ui?sh.ui(p):'')+(sh.nolock?'':`<div class="lock">&#9650; OPERATORS <b>FUND</b></div>`);
+  S('ui').style.opacity=Math.min(fadeIn,fadeOut);
+};
+</script></body></html>

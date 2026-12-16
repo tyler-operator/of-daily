@@ -1,0 +1,10 @@
+R1: red tag in scenes 2/4/5 -> inpainted; split frame panes -> inspector left, office right
+R2: 300 grid -> exact 20x15 tiles in top 1440px, count lands at 60% of phrase
+R3: text placed in empty picture areas (p5, p10); camera on payroll beat framed off the technician; bottom shade .88
+R4: payroll beat camera framed right of the rope; inspector icons 1.6x with TODAY / FRONTIER labels
+R5: payroll zoom 1.6 keeps rope out of frame; margin slings 700px, bars and numbers below them, +60% between bars
+R6: p2 sling shorter so text clears it; p10 text x=240 off the rope; p16 number in the bottom third
+R7: lead 0.25 / tail 0.3 per beat (was 0.4/0.5), ~2.5s of dead air removed
+R8: slings sway on held frames; lockup hidden under the door
+R9: word captions moved to the top band (48/72px) so the big text owns the lower third
+R10: office and floor lines cut to six words

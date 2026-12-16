@@ -201,13 +201,13 @@
       "caption": "reels/r003-wire-rope-ladder/caption.txt",
       "video": "reels/r003-wire-rope-ladder/r003-wire-rope-ladder.mp4",
       "tags": "topic:wire-rope hook:law format:reel40 source:wire-rope-rigging-and-lifting series:industries",
-      "seconds": 42.7,
+      "seconds": 40.4,
       "voice": false,
       "editor": {
         "gate1": "pass r2",
         "gate2": "pass r2"
       },
-      "note": "v3: 25 cue-timed visual events on 95 words. Silent until ELEVENLABS keys; Action refilms with voice."
+      "note": "v4 scene film: 20 phrases, 20 shots, 5 scenes, camera per phrase. Silent until ELEVENLABS keys."
     }
   ]
 }

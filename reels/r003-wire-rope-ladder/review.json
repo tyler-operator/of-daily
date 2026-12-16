@@ -5,34 +5,34 @@
     "codec: want h264 + aac"
   ],
   "notes": [
-    "silent render, 42.7s on estimated timing; length check deferred to the voiced render"
+    "silent render, 40.4s on estimated timing; length check deferred to the voiced render"
   ],
-  "duration": 42.67,
+  "duration": 40.37,
   "frames": [
     {
       "t": 0.5,
-      "mean": 34.1,
-      "stddev": 25.9
+      "mean": 62.9,
+      "stddev": 49.1
     },
     {
-      "t": 10.67,
-      "mean": 33.3,
-      "stddev": 22.7
+      "t": 10.09,
+      "mean": 45.4,
+      "stddev": 40.5
     },
     {
-      "t": 21.33,
-      "mean": 39.7,
-      "stddev": 36.0
+      "t": 20.18,
+      "mean": 72.4,
+      "stddev": 38.8
     },
     {
-      "t": 32.0,
-      "mean": 35.6,
-      "stddev": 28.7
+      "t": 30.28,
+      "mean": 63.3,
+      "stddev": 50.5
     },
     {
-      "t": 41.67,
-      "mean": 67.0,
-      "stddev": 65.0
+      "t": 39.37,
+      "mean": 96.7,
+      "stddev": 54.0
     }
   ],
   "audio": {

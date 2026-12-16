@@ -19,7 +19,7 @@ for e in queue["posts"]:
     rdir = os.path.join("reels", e["slug"])
     print(f"rendering {e['slug']}")
     _sc = json.load(open(os.path.join(ROOT, rdir, "script.json")))
-    script = "film_ladder.py" if _sc.get("renderer") == "film_ladder" else ("film_reel.py" if any(b.get("hero") or b.get("scene") for b in _sc["beats"]) else "render_reel.py")
+    script = "film_scenes.py" if _sc.get("renderer") == "film_scenes" else "film_ladder.py" if _sc.get("renderer") == "film_ladder" else ("film_reel.py" if any(b.get("hero") or b.get("scene") for b in _sc["beats"]) else "render_reel.py")
     r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", script), rdir])
     if r.returncode != 0:
         print(f"::error::render failed for {e['slug']}")
