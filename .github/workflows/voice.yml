@@ -1,0 +1,36 @@
+name: voice
+
+# Voices one reel script with ElevenLabs (Ty's cloned voice) and commits
+# vo.mp3 + words.json back. Filming happens elsewhere. Nothing publishes here.
+
+on:
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: "Reel folder, e.g. reels/r004-wire-rope-v3"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Voice
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+        run: python scripts/voice.py "${{ inputs.reel }}"
+      - name: Commit
+        run: |
+          git config user.name  "of-daily bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add "${{ inputs.reel }}"
+          git commit -m "voiced ${{ inputs.reel }}" || exit 0
+          git pull --rebase
+          git push

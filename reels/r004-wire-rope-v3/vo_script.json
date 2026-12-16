@@ -1,0 +1,288 @@
+{
+ "title": "Wire rope, rigging and lifting (v3 reel)",
+ "source_post": "posts/012-wire-rope-v3",
+ "pattern": "wiki/analysis/atlas-berry-reel-script-patterns.md",
+ "beats": [
+  {
+   "id": "hook",
+   "vo": "Every lifting sling has to be inspected once a year. By law. That's recurring revenue, written into the law.",
+   "cues": [
+    {
+     "on": "Every lifting",
+     "slide": 1,
+     "show": [
+      150,
+      330
+     ]
+    },
+    {
+     "on": "once a year",
+     "slide": 1,
+     "show": [
+      440,
+      800
+     ]
+    },
+    {
+     "on": "That's recurring",
+     "slide": 1,
+     "show": [
+      800,
+      1240
+     ]
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "vo": "It's a 2.3 billion dollar market across the US and Canada. Run by small shops. About 300 in Canada, at 1.9 million each.",
+   "cues": [
+    {
+     "on": "It's a",
+     "slide": 2,
+     "show": [
+      400,
+      900
+     ],
+     "xmax": 650
+    },
+    {
+     "on": "About 300",
+     "slide": 2,
+     "show": [
+      590,
+      900
+     ],
+     "xmin": 650
+    },
+    {
+     "on": "1.9 million",
+     "slide": 2,
+     "show": [
+      1000,
+      1240
+     ]
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "vo": "So where does the money go? One inspection day earns about a thousand dollars. But the office behind it costs as much as the inspector. It's a mechanic who makes money on the hoist and gives it back at the front desk.",
+   "cues": [
+    {
+     "on": "So where",
+     "slide": 4,
+     "show": [
+      370,
+      1000
+     ]
+    },
+    {
+     "on": "One inspection",
+     "slide": 5,
+     "show": [
+      400,
+      540
+     ]
+    },
+    {
+     "on": "But the",
+     "slide": 5,
+     "show": [
+      700,
+      800
+     ]
+    },
+    {
+     "on": "costs as",
+     "slide": 5,
+     "show": [
+      540,
+      700
+     ]
+    },
+    {
+     "on": "It's a",
+     "slide": 5,
+     "show": [
+      790,
+      1240
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team",
+   "vo": "Now look at the best shops. AI assistants take over five roles. 17 people do the work of 22. That frees 260 thousand dollars of payroll, for 60 thousand a year.",
+   "cues": [
+    {
+     "on": "Now look",
+     "slide": 6,
+     "show": [
+      370,
+      830
+     ]
+    },
+    {
+     "on": "AI assistants",
+     "slide": 6,
+     "show": [
+      830,
+      900
+     ]
+    },
+    {
+     "on": "That frees",
+     "slide": 6,
+     "show": [
+      940,
+      1120
+     ]
+    }
+   ]
+  },
+  {
+   "id": "online",
+   "vo": "And here's the catch. Buyers already search 13,000 times a month. 45 million dollars is bought online today. Most shops still quote by phone.",
+   "cues": [
+    {
+     "on": "And here's",
+     "slide": 8,
+     "show": [
+      330,
+      400
+     ]
+    },
+    {
+     "on": "Buyers already",
+     "slide": 8,
+     "show": [
+      900,
+      1000
+     ]
+    },
+    {
+     "on": "45 million",
+     "slide": 8,
+     "show": [
+      1000,
+      1240
+     ]
+    },
+    {
+     "on": "Most shops",
+     "slide": 8,
+     "show": [
+      400,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "vo": "So here's my read. Same slings. Same customers. The median shop keeps 10 cents of every dollar. The frontier keeps 16. That's 60 percent more margin in 12 months.",
+   "cues": [
+    {
+     "on": "So here's",
+     "slide": 9,
+     "show": [
+      340,
+      400
+     ]
+    },
+    {
+     "on": "The median",
+     "slide": 9,
+     "show": [
+      400,
+      1060
+     ],
+     "xmax": 180
+    },
+    {
+     "on": "The frontier",
+     "slide": 9,
+     "show": [
+      400,
+      1060
+     ],
+     "xmin": 180
+    },
+    {
+     "on": "That's 60",
+     "slide": 9,
+     "show": [
+      1060,
+      1240
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kicker",
+   "vo": "The inspection is the law. The margin is a choice.",
+   "cues": [
+    {
+     "on": "The inspection",
+     "slide": 10,
+     "show": [
+      330,
+      1000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "vo": "Comment RIGGING and we'll send you the full report.",
+   "cues": [
+    {
+     "on": "Comment RIGGING",
+     "slide": 10,
+     "show": [
+      1000,
+      1300
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  [
+   "Sling inspected at least once a year, by law",
+   "Record, wire rope (ASME B30.9 / CSA B167 periodic inspection)",
+   "public"
+  ],
+  [
+   "$2.3B market, USA + Canada",
+   "Record, slide 2",
+   "OF model"
+  ],
+  [
+   "~300 specialist shops in Canada, ~$1.9M sales each",
+   "Record, slide 2",
+   "OF model"
+  ],
+  [
+   "Inspection day ~$1,080; office paperwork 18% = inspector wage 18%",
+   "Record, slide 5",
+   "OF model, illustrative job"
+  ],
+  [
+   "17 of 22 roles, $260K payroll freed for $60K",
+   "Rigging margin model (vault)",
+   "OF model"
+  ],
+  [
+   "13,000 searches/month, $45M bought online",
+   "DataforSEO Dec 2026 + funnel, vault",
+   "OF model"
+  ],
+  [
+   "10% to 16% EBITDA, +60%, 12 months",
+   "Rigging margin model (vault)",
+   "OF model"
+  ]
+ ]
+}
