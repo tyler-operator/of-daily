@@ -296,6 +296,27 @@
       "_note": "Approved by Ty 2026-12-17 in chat.",
       "published_at": "2026-12-18T03:49:17Z",
       "media_id": "18136698865827256"
+    },
+    {
+      "slug": "016-robot-integration",
+      "title": "Robot integration and service",
+      "status": "ready",
+      "publish_at": "2026-12-18",
+      "caption": "posts/016-robot-integration/caption.txt",
+      "slides": [
+        "posts/016-robot-integration/robot_01.jpg",
+        "posts/016-robot-integration/robot_02.jpg",
+        "posts/016-robot-integration/robot_03.jpg",
+        "posts/016-robot-integration/robot_04.jpg",
+        "posts/016-robot-integration/robot_05.jpg",
+        "posts/016-robot-integration/robot_06.jpg",
+        "posts/016-robot-integration/robot_07.jpg",
+        "posts/016-robot-integration/robot_08.jpg",
+        "posts/016-robot-integration/robot_09.jpg",
+        "posts/016-robot-integration/robot_10.jpg"
+      ],
+      "tags": "topic:robot-integration hook:contrast format:carousel10 source:industrial-robot-integration-and-service",
+      "_note": "Corrected numbers. Ty OK in chat 2026-12-17."
     }
   ]
 }
