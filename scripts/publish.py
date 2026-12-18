@@ -149,6 +149,9 @@ def publish_reel(entry, caption):
               "share_to_feed": "true"}
     if entry.get("cover_url"):
         params["cover_url"] = raw_url(entry["cover_url"])
+    if entry.get("ai_voice"):
+        # Instagram requires its AI label on realistic AI voiceovers.
+        params["is_ai_generated"] = "true"
     container = post(f"{IG_USER_ID}/media", params)["id"]
     wait_ready(container, "reel", timeout=900)
     published = post(f"{IG_USER_ID}/media_publish", {"creation_id": container})

@@ -331,7 +331,8 @@
       "cover_url": "reels/r005-answers-in-the-pnl/cover.jpg",
       "tags": "topic:pnl hook:contrast format:reel90 series:operator-math",
       "seconds": 86.2,
-      "voice": true
+      "voice": true,
+      "ai_voice": true
     }
   ]
 }
