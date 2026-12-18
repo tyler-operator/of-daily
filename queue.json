@@ -324,20 +324,21 @@
       "slug": "r005-answers-in-the-pnl",
       "title": "Operator Math: P&L",
       "media_type": "REELS",
-      "status": "published",
+      "status": "ready",
       "publish_at": "2026-12-18",
       "caption": "reels/r005-answers-in-the-pnl/caption.txt",
       "video": "reels/r005-answers-in-the-pnl/r005-answers-in-the-pnl.mp4",
-      "cover_url": "reels/r005-answers-in-the-pnl/cover.jpg",
+      "cover_url": "reels/r005-answers-in-the-pnl/cover-wasting-32k.jpg",
       "tags": "topic:pnl hook:contrast format:reel90 series:operator-math",
       "seconds": 86.2,
       "voice": true,
       "ai_voice": true,
       "series": "operator-math",
       "type": "P&L",
-      "replaces_media_id": "18428756131083533",
-      "published_at": "2026-12-18T19:04:28Z",
-      "media_id": "17950821084366446"
+      "replaces_media_id": [
+        "18428756131083533",
+        "17950821084366446"
+      ]
     }
   ]
 }
