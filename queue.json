@@ -300,7 +300,7 @@
     {
       "slug": "016-robot-integration",
       "title": "Robot integration and service",
-      "status": "ready",
+      "status": "published",
       "publish_at": "2026-12-18",
       "caption": "posts/016-robot-integration/caption.txt",
       "slides": [
@@ -316,7 +316,9 @@
         "posts/016-robot-integration/robot_10.jpg"
       ],
       "tags": "topic:robot-integration hook:contrast format:carousel10 source:industrial-robot-integration-and-service",
-      "_note": "Corrected numbers. Ty OK in chat 2026-12-17."
+      "_note": "Corrected numbers. Ty OK in chat 2026-12-17.",
+      "published_at": "2026-12-18T03:59:38Z",
+      "media_id": "18060379949588083"
     }
   ]
 }
