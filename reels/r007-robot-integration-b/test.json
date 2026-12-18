@@ -1,0 +1,48 @@
+{
+ "version_id": "r007-robot-integration-b",
+ "control_id": "r007-robot-integration",
+ "hook": "What does a factory robot really cost? The robot is the small part of the answer.",
+ "hook_type": "question",
+ "voice": {
+  "candidate": null,
+  "status": "untested",
+  "silent": true
+ },
+ "visual_treatment": {
+  "hero": "the robot arm",
+  "palette": "light",
+  "motion": "coded animation, travelling camera, word-cued"
+ },
+ "other_variables": {
+  "words": 219,
+  "seconds": 81.7,
+  "door": "ROBOT"
+ },
+ "intended_comparison": "hook A vs B vs C, same body",
+ "changed_variables": [
+  "hook line",
+  "hook visual",
+  "palette"
+ ],
+ "confounders": [
+  "posting day",
+  "slot",
+  "topic age"
+ ],
+ "metrics_available": {},
+ "review_window": [
+  "24h",
+  "72h",
+  "7d"
+ ],
+ "paid_generations": 0,
+ "failures": [],
+ "sources": [
+  "$285,000 cell, 25% arm, 39% engineering hours, 4% service: Operators Fund cell model (016)",
+  "$71,000 = 25%, $111,000 = 39%",
+  "$79,800 = 4% x 285,000 x 7",
+  "about half of hours billed: CSIA study of control system integrators, leaders 56.4%",
+  "3 vs 4.5 days: Operators Fund model (016)",
+  "11 in 12 own no robot: Statistics Canada robot adoption 8.4%"
+ ]
+}

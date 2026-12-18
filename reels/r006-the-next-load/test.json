@@ -1,0 +1,41 @@
+{
+ "version_id": "r006-the-next-load",
+ "control_id": "r006-the-next-load",
+ "hook": "You run ten trucks. One of them is parked all day. And nobody in the building has noticed.",
+ "hook_type": "contrast",
+ "voice": {
+  "candidate": null,
+  "status": "untested",
+  "silent": true
+ },
+ "visual_treatment": {
+  "hero": "the truck",
+  "palette": "dark",
+  "motion": "coded animation, travelling camera, word-cued"
+ },
+ "other_variables": {
+  "words": 218,
+  "seconds": 81.9,
+  "door": "DOCK"
+ },
+ "intended_comparison": "hook A vs B vs C, same body",
+ "changed_variables": [],
+ "confounders": [
+  "posting day",
+  "slot",
+  "topic age"
+ ],
+ "metrics_available": {},
+ "review_window": [
+  "24h",
+  "72h",
+  "7d"
+ ],
+ "paid_generations": 0,
+ "failures": [],
+ "sources": [
+  "10 hours = 20 min x 3 loads x 10 trucks",
+  "$87,500 = 10 x 35 x 250",
+  "$129,000 found, $34,000 annual trailer rental: Operators Fund case, the next load. Fleet size on the case page conflicts (17 in title, 15 in body), left out of the script"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "title": "The next load",
+ "source_post": "posts/014-the-next-load",
+ "hero": "the truck",
+ "variant": "b",
+ "beats": [
+  {
+   "id": "hook",
+   "vo": "Before you buy another truck, go stand at your loading dock for an hour."
+  },
+  {
+   "id": "number",
+   "vo": "Here's why. A truck backs into your dock and waits 20 minutes before loading starts. Three loads a day. Ten trucks. That's ten hours, every day."
+  },
+  {
+   "id": "translate",
+   "vo": "Ten hours is one driver's whole shift. It's like paying for a truck that never leaves the yard. At $35 an hour, that's $87,500 a year in wages alone."
+  },
+  {
+   "id": "bridge",
+   "vo": "So why doesn't anyone see it? Because there's no line on the P&L called waiting. It sits inside driver wages, and every truck looks busy."
+  },
+  {
+   "id": "mechanism",
+   "vo": "So go stand at the dock. Write down three times. Truck in. Loading starts. Truck out. Now look at what fills the gap. Someone finds the paperwork. Someone pulls the order. Someone looks for a forklift. None of that needs the truck there."
+  },
+  {
+   "id": "analogy",
+   "vo": "It's a restaurant that starts chopping onions after you sit down. You could buy another truck. Or you could have the next load ready before this one gets back."
+  },
+  {
+   "id": "read",
+   "vo": "We did this in our own fleet. We found $129,000 a year. The fix cost $34,000 a year. Here's my read. Your drivers already know. Ask them first."
+  },
+  {
+   "id": "door",
+   "vo": "The load should wait for the truck. Never the other way round. Comment DOCK and we'll send you the playbook."
+  }
+ ]
+}

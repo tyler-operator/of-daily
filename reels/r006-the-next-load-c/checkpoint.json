@@ -1,0 +1,8 @@
+{
+ "stage": "film",
+ "status": "INCOMPLETE",
+ "voice": false,
+ "script": "hook not yet seen by Ty",
+ "next": "voice.yml, then python reels/_engine/film.py film r006-the-next-load-c",
+ "queue": "not queued, draft until Ty says POST"
+}

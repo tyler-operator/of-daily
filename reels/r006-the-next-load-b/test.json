@@ -1,0 +1,45 @@
+{
+ "version_id": "r006-the-next-load-b",
+ "control_id": "r006-the-next-load",
+ "hook": "Before you buy another truck, go stand at your loading dock for an hour.",
+ "hook_type": "mistake",
+ "voice": {
+  "candidate": null,
+  "status": "untested",
+  "silent": true
+ },
+ "visual_treatment": {
+  "hero": "the truck",
+  "palette": "light",
+  "motion": "coded animation, travelling camera, word-cued"
+ },
+ "other_variables": {
+  "words": 214,
+  "seconds": 80.3,
+  "door": "DOCK"
+ },
+ "intended_comparison": "hook A vs B vs C, same body",
+ "changed_variables": [
+  "hook line",
+  "hook visual",
+  "palette"
+ ],
+ "confounders": [
+  "posting day",
+  "slot",
+  "topic age"
+ ],
+ "metrics_available": {},
+ "review_window": [
+  "24h",
+  "72h",
+  "7d"
+ ],
+ "paid_generations": 0,
+ "failures": [],
+ "sources": [
+  "10 hours = 20 min x 3 loads x 10 trucks",
+  "$87,500 = 10 x 35 x 250",
+  "$129,000 found, $34,000 annual trailer rental: Operators Fund case, the next load. Fleet size on the case page conflicts (17 in title, 15 in body), left out of the script"
+ ]
+}

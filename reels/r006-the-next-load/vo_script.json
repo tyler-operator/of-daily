@@ -2,6 +2,7 @@
  "title": "The next load",
  "source_post": "posts/014-the-next-load",
  "hero": "the truck",
+ "variant": "a",
  "beats": [
   {
    "id": "hook",
@@ -17,7 +18,11 @@
   },
   {
    "id": "bridge",
-   "vo": "So why doesn't anyone see it? Because there's no line on the P&L called waiting. It sits inside driver wages, and every truck looks busy. So go stand at the dock. Write down three times. Truck in. Loading starts. Truck out. Now look at what fills the gap. Someone finds the paperwork. Someone pulls the order. Someone looks for a forklift. None of that needs the truck there."
+   "vo": "So why doesn't anyone see it? Because there's no line on the P&L called waiting. It sits inside driver wages, and every truck looks busy."
+  },
+  {
+   "id": "mechanism",
+   "vo": "So go stand at the dock. Write down three times. Truck in. Loading starts. Truck out. Now look at what fills the gap. Someone finds the paperwork. Someone pulls the order. Someone looks for a forklift. None of that needs the truck there."
   },
   {
    "id": "analogy",

@@ -1,0 +1,40 @@
+{
+ "title": "Robot integration",
+ "source_post": "posts/016-robot-integration",
+ "hero": "the robot arm",
+ "variant": "a",
+ "beats": [
+  {
+   "id": "hook",
+   "vo": "Everyone looks at the robot. It's a quarter of the bill."
+  },
+  {
+   "id": "number",
+   "vo": "Picture one robot cell, installed. $285,000. The arm is $71,000 of that. So who gets the rest?"
+  },
+  {
+   "id": "translate",
+   "vo": "Some goes to the fixture that holds the part. The tool that grabs it. The fence around it. But the biggest piece isn't a thing at all. It's hours. $111,000 of people drawing, programming, installing and testing."
+  },
+  {
+   "id": "catch",
+   "vo": "Here's the catch. An integrator gets paid for about half the engineering hours it carries. Quotes that don't win. Jobs that run long. Nobody gets an invoice for those."
+  },
+  {
+   "id": "analogy",
+   "vo": "It's a tailor who measures everyone who walks in, and only some of them buy the suit."
+  },
+  {
+   "id": "mechanism",
+   "vo": "Now look at what changes it. Sell a standard cell, and you stop drawing from a blank page. Program it offline, and a part takes three days, not four and a half. Then service what you built. At 4% a year, that one cell pays another $79,800 over seven years."
+  },
+  {
+   "id": "read",
+   "vo": "Here's my read. 11 in 12 Canadian factories don't own a robot yet. I don't think the shop that wins them has the best arm. I think it wastes the fewest hours."
+  },
+  {
+   "id": "door",
+   "vo": "The robot gets the attention. The hours are where the money is. Comment ROBOT and we'll send you the full report."
+  }
+ ]
+}
