@@ -256,7 +256,6 @@
       "title": "The answers are in the P&L",
       "status": "ready",
       "publish_at": "2026-12-18",
-      "publish_slot": "11:50",
       "caption": "posts/013-answers-in-the-pnl/caption.txt",
       "slides": [
         "posts/013-answers-in-the-pnl/floor_01.jpg",
@@ -278,7 +277,6 @@
       "title": "The next load",
       "status": "ready",
       "publish_at": "2026-12-18",
-      "publish_slot": "17:50",
       "caption": "posts/014-the-next-load/caption.txt",
       "slides": [
         "posts/014-the-next-load/dock_01.jpg",
