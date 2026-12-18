@@ -277,7 +277,7 @@
     {
       "slug": "014-the-next-load",
       "title": "The next load",
-      "status": "ready",
+      "status": "published",
       "publish_at": "2026-12-18",
       "caption": "posts/014-the-next-load/caption.txt",
       "slides": [
@@ -293,7 +293,9 @@
         "posts/014-the-next-load/dock_10.jpg"
       ],
       "tags": "topic:transportation hook:question format:carousel10 source:we-found-129k-in-a-17-truck-fleet-and-fixed-it-for-34k",
-      "_note": "Approved by Ty 2026-12-17 in chat."
+      "_note": "Approved by Ty 2026-12-17 in chat.",
+      "published_at": "2026-12-18T03:49:17Z",
+      "media_id": "18136698865827256"
     }
   ]
 }
