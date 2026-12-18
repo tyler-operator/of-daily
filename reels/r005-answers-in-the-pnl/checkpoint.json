@@ -1,5 +1,8 @@
 {
- "stage": "story",
- "status": "script approved by Ty 2026-12-17",
- "notes": "next: cues, new visuals, voice (needs ELEVENLABS secrets)"
+ "stage": "film",
+ "status": "INCOMPLETE",
+ "voice": false,
+ "script": "approved by Ty 2026-12-17",
+ "next": "voice.yml, then python reels/_engine/film.py film r005-answers-in-the-pnl-a",
+ "queue": "not queued, draft until Ty says POST"
 }

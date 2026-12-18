@@ -1,0 +1,36 @@
+{
+ "title": "The answers are in the P&L",
+ "source_post": "posts/013-answers-in-the-pnl",
+ "hero": "the stopwatch",
+ "variant": "c",
+ "beats": [
+  {
+   "id": "hook",
+   "vo": "$256,000 a year. Hiding in the ten minutes between steps."
+  },
+  {
+   "id": "number",
+   "vo": "So go stand at one station. Bring a stopwatch. Say one cycle takes 21 and a half minutes. Time every step. A minute and a half adds value. The other twenty is jams, waiting and moving things around."
+  },
+  {
+   "id": "translate",
+   "vo": "Over a full shift, that's 33 minutes of real work. You paid for eight hours."
+  },
+  {
+   "id": "bridge",
+   "vo": "So where does the money hide? Look at the two worst steps. Six minutes clearing a jam. Five minutes waiting for a forklift. Get ten of those back. 22 cycles a shift. 250 days. $35 an hour. That's $32,000 a year, from one station. Across eight stations, it's $256,000."
+  },
+  {
+   "id": "analogy",
+   "vo": "The P&L is a bathroom scale. It gives you the number. It doesn't tell you what you ate. Most of us chase the loudest problem. Start with the most expensive one."
+  },
+  {
+   "id": "read",
+   "vo": "We did this on our own floor. Machines were stopped 10% of the time. We got that to 1.1%. Waste went from 22% to under 5%. Here's my read. You don't need software to start. You need four hours and a stopwatch."
+  },
+  {
+   "id": "door",
+   "vo": "The P&L tells you where to look. The shop floor tells you what to change. Comment FLOOR and we'll send you the real numbers."
+  }
+ ]
+}

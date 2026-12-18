@@ -1,0 +1,47 @@
+{
+ "version_id": "r005-answers-in-the-pnl-b",
+ "control_id": "r005-answers-in-the-pnl",
+ "hook": "We all fix the loudest problem first. It might not be the one costing you the most.",
+ "hook_type": "mistake",
+ "voice": {
+  "candidate": null,
+  "status": "untested",
+  "silent": true
+ },
+ "visual_treatment": {
+  "hero": "the stopwatch",
+  "palette": "light",
+  "motion": "coded animation, travelling camera, word-cued"
+ },
+ "other_variables": {
+  "words": 216,
+  "seconds": 81.3,
+  "door": "FLOOR"
+ },
+ "intended_comparison": "hook A vs B vs C, same body",
+ "changed_variables": [
+  "hook line",
+  "hook visual",
+  "palette"
+ ],
+ "confounders": [
+  "posting day",
+  "slot",
+  "topic age"
+ ],
+ "metrics_available": {},
+ "review_window": [
+  "24h",
+  "72h",
+  "7d"
+ ],
+ "paid_generations": 0,
+ "failures": [],
+ "sources": [
+  "21.5 min cycle, 1.5 min value added, 8 stations, 22 cycles, 250 days, $35/hr: carousel 013 worked example",
+  "33 min = 22 x 1.5",
+  "$32,000 = 10/60 x 22 x 250 x 35 = 32,083",
+  "$256,000 = 32,083 x 8 = 256,667",
+  "10% to 1.1% stopped, 22% to under 5% waste: Operators Fund case, the answers are in the P&L"
+ ]
+}
