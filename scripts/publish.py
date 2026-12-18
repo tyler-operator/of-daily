@@ -191,6 +191,8 @@ def main():
     caption_path = os.path.join(ROOT, entry["caption"])
     with open(caption_path) as f:
         caption = f.read().strip()
+    # Internal tracking line (topic: hook: format: source:) never goes public.
+    caption = re.sub(r"(?m)^topic:\S+.*$", "", caption).strip()
     caption = cap_hashtags(caption)
     if len(caption) > 2200:
         fail(f"caption is {len(caption)} chars, over the 2200 limit")
