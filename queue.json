@@ -319,6 +319,19 @@
       "_note": "Corrected numbers. Ty OK in chat 2026-12-17.",
       "published_at": "2026-12-18T03:59:38Z",
       "media_id": "18060379949588083"
+    },
+    {
+      "slug": "r005-answers-in-the-pnl",
+      "title": "Operator Math: one machine, $32,000 a year",
+      "media_type": "REELS",
+      "status": "draft",
+      "publish_at": "2026-12-18",
+      "caption": "reels/r005-answers-in-the-pnl/caption.txt",
+      "video": "reels/r005-answers-in-the-pnl/r005-answers-in-the-pnl.mp4",
+      "cover_url": "reels/r005-answers-in-the-pnl/cover.jpg",
+      "tags": "topic:pnl hook:contrast format:reel90 series:operator-math",
+      "seconds": 86.2,
+      "voice": true
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
  "version_id": "r005-answers-in-the-pnl",
  "control_id": "r005-answers-in-the-pnl",
- "hook": "Your P&L says you had a bad month. It can't tell you which machine did it.",
+ "hook": "Your P&L says you had a good month. It isn't telling you one machine costs you $32,000 a year.",
  "hook_type": "contrast",
  "voice": {
-  "candidate": null,
+  "candidate": "Eric, ElevenLabs stock, Multilingual v2",
   "status": "untested",
-  "silent": true
+  "silent": false
  },
  "visual_treatment": {
   "hero": "the stopwatch",
@@ -14,9 +14,11 @@
   "motion": "coded animation, travelling camera, word-cued"
  },
  "other_variables": {
-  "words": 215,
-  "seconds": 81.0,
-  "door": "FLOOR"
+  "words": 237,
+  "seconds": 86.2,
+  "door": "FLOOR",
+  "series": "Operator Math",
+  "cover": "cover.jpg"
  },
  "intended_comparison": "hook A vs B vs C, same body",
  "changed_variables": [],
@@ -34,10 +36,9 @@
  "paid_generations": 0,
  "failures": [],
  "sources": [
-  "21.5 min cycle, 1.5 min value added, 8 stations, 22 cycles, 250 days, $35/hr: carousel 013 worked example",
-  "33 min = 22 x 1.5",
-  "$32,000 = 10/60 x 22 x 250 x 35 = 32,083",
-  "$256,000 = 32,083 x 8 = 256,667",
-  "10% to 1.1% stopped, 22% to under 5% waste: Operators Fund case, the answers are in the P&L"
+  "Worked example, Ty 2026-12-18: 21 min cycle, 7 adds value, 6 jam, 5 forklift, 3 moving; 8 h less 1 h breaks = 420 min = 20 cycles; 140 min = 2 h 20",
+  "$32,000 = 11 min x 20 x 250 days x $35/h = 32,083; x8 = 256,667",
+  "10% to 1.1% stopped: Operators Fund case",
+  "Differs from carousel 013 worked example (21.5 min cycle, 1.5 min value added)"
  ]
 }

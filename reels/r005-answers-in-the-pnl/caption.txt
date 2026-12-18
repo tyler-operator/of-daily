@@ -1,13 +1,21 @@
 Comment FLOOR and we'll send you the real numbers.
 
-Your P&L says you had a bad month. It can't tell you which machine did it.
+Operator Math: one machine, $32,000 a year.
 
-So go stand at one station. Bring a stopwatch. Say one cycle takes 21 and a half minutes. Time every step. A minute and a half adds value. The other twenty is jams, waiting and moving things around.
+Your P&L says you had a good month. It gives you the number. It doesn't tell you what you ate.
 
-Over a full shift, that's 33 minutes of real work. You paid for eight hours.
+Stand at one station for a day with a stopwatch:
 
-So where does the money hide? Look at the two worst steps. Six minutes clearing a jam. Five minutes waiting for a forklift. Get ten of those back. 22 cycles a shift. 250 days. $35 an hour. That's $32,000 a year, from one station. Across eight stations, it's $256,000.
+21 minute cycle
+7 minutes adds value
+6 minutes clearing a jam
+5 minutes waiting for a forklift
+3 minutes moving things
 
-Follow @operatorsfund
+Those two worst steps are 11 minutes, 20 times a day. At $35 an hour over 250 days, that's $32,000 a year. From one station.
+
+Our thesis: 80% of the value in a business comes from improving how it runs. We show you how.
+
+Follow @operatorsfund for more Operator Math.
 
 #manufacturing #leanmanufacturing #shopfloor #operations #businessowner

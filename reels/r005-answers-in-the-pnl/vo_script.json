@@ -1,36 +1,49 @@
 {
- "title": "The answers are in the P&L",
+ "title": "One machine. $32,000 a year.",
+ "series": "Operator Math",
  "source_post": "posts/013-answers-in-the-pnl",
  "hero": "the stopwatch",
  "variant": "a",
  "beats": [
   {
    "id": "hook",
-   "vo": "Your P&L says you had a bad month. It can't tell you which machine did it."
+   "vo": "Your P&L says you had a good month. It isn't telling you one machine costs you $32,000 a year."
   },
   {
-   "id": "number",
-   "vo": "So go stand at one station. Bring a stopwatch. Say one cycle takes 21 and a half minutes. Time every step. A minute and a half adds value. The other twenty is jams, waiting and moving things around."
+   "id": "scale",
+   "vo": "The P&L is a bathroom scale. It gives you the number. It doesn't tell you what you ate. There's profit hiding in there that finance can't see."
   },
   {
-   "id": "translate",
-   "vo": "Over a full shift, that's 33 minutes of real work. You paid for eight hours."
+   "id": "go",
+   "vo": "So go stand at one station for a day. Bring a stopwatch. Time every step."
   },
   {
-   "id": "bridge",
-   "vo": "So where does the money hide? Look at the two worst steps. Six minutes clearing a jam. Five minutes waiting for a forklift. Get ten of those back. 22 cycles a shift. 250 days. $35 an hour. That's $32,000 a year, from one station. Across eight stations, it's $256,000."
+   "id": "math",
+   "vo": "Here's the math. Say one cycle takes 21 minutes. Seven minutes adds value. The other 14 is jams, waiting and moving things around."
   },
   {
-   "id": "analogy",
-   "vo": "The P&L is a bathroom scale. It gives you the number. It doesn't tell you what you ate. Most of us chase the loudest problem. Start with the most expensive one."
+   "id": "shift",
+   "vo": "You pay for eight hours. Take out an hour for breaks. That's seven hours on the floor, and 20 cycles. Two hours and 20 minutes of it is real work."
+  },
+  {
+   "id": "question",
+   "vo": "Seems obvious. But most days we ask one question. Did the order get out today? It did. So nobody looks."
+  },
+  {
+   "id": "worst steps",
+   "vo": "Here's the profit that question misses. Take the two worst steps. Six minutes clearing a jam. Five minutes waiting for a forklift. That's 11 minutes, 20 times a day. At $35 an hour, it's $32,000 a year. From one station. Across eight stations, it's $256,000."
+  },
+  {
+   "id": "proof",
+   "vo": "We did this on our own floor. Machines were stopped 10% of the time. We got that to 1.1%."
   },
   {
    "id": "read",
-   "vo": "We did this on our own floor. Machines were stopped 10% of the time. We got that to 1.1%. Waste went from 22% to under 5%. Here's my read. You don't need software to start. You need four hours and a stopwatch."
+   "vo": "Here's my read. You don't need software to start. You need one day and a stopwatch. The P&L gives you the number. The shop floor tells you what you ate."
   },
   {
    "id": "door",
-   "vo": "The P&L tells you where to look. The shop floor tells you what to change. Comment FLOOR and we'll send you the real numbers."
+   "vo": "Comment FLOOR and we'll send you the real numbers."
   }
  ]
 }

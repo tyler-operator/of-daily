@@ -47,3 +47,16 @@ if __name__=='__main__':
         w,t=words(r);print(k,len(w),'words',round(t,1),'s')
     assert 2+3.5+6+1.5+2+5+1.5==21.5
     print(22*1.5,22*21.5/60,10*22/60*250*35,10*22/60*250*35*8, 285000*.25,285000*.39,285000*.04*7)
+
+# 2026-12-18: P&L script v2, Ty's edit, approved
+_b=[x.strip() for x in """Your P&L says you had a good month. It isn't telling you one machine costs you $32,000 a year.
+The P&L is a bathroom scale. It gives you the number. It doesn't tell you what you ate. There's profit hiding in there that finance can't see.
+So go stand at one station for a day. Bring a stopwatch. Time every step.
+Here's the math. Say one cycle takes 21 minutes. Seven minutes adds value. The other 14 is jams, waiting and moving things around.
+You pay for eight hours. Take out an hour for breaks. That's seven hours on the floor, and 20 cycles. Two hours and 20 minutes of it is real work.
+Seems obvious. But most days we ask one question. Did the order get out today? It did. So nobody looks.
+Here's the profit that question misses. Take the two worst steps. Six minutes clearing a jam. Five minutes waiting for a forklift. That's 11 minutes, 20 times a day. At $35 an hour, it's $32,000 a year. From one station. Across eight stations, it's $256,000.
+We did this on our own floor. Machines were stopped 10% of the time. We got that to 1.1%.
+Here's my read. You don't need software to start. You need one day and a stopwatch. The P&L gives you the number. The shop floor tells you what you ate.
+Comment FLOOR and we'll send you the real numbers.""".split('\n')]
+R['r005-answers-in-the-pnl-a'].update(topic='pnl2',beats=_b,hook_type='contrast')

@@ -1,8 +1,7 @@
 {
- "stage": "film",
- "status": "INCOMPLETE",
- "voice": false,
- "script": "approved by Ty 2026-12-17",
- "next": "voice.yml, then python reels/_engine/film.py film r005-answers-in-the-pnl-a",
- "queue": "not queued, draft until Ty says POST"
+ "stage": "editor",
+ "status": "ready for Ty",
+ "voice": true,
+ "script": "v2 approved by Ty 2026-12-18",
+ "queue": "draft until Ty says POST"
 }
