@@ -250,6 +250,50 @@
       ],
       "published_at": "2026-12-16T02:59:58Z",
       "media_id": "18376616488244868"
+    },
+    {
+      "slug": "013-answers-in-the-pnl",
+      "title": "The answers are in the P&L",
+      "status": "ready",
+      "publish_at": "2026-12-18",
+      "publish_slot": "11:50",
+      "caption": "posts/013-answers-in-the-pnl/caption.txt",
+      "slides": [
+        "posts/013-answers-in-the-pnl/floor_01.jpg",
+        "posts/013-answers-in-the-pnl/floor_02.jpg",
+        "posts/013-answers-in-the-pnl/floor_03.jpg",
+        "posts/013-answers-in-the-pnl/floor_04.jpg",
+        "posts/013-answers-in-the-pnl/floor_05.jpg",
+        "posts/013-answers-in-the-pnl/floor_06.jpg",
+        "posts/013-answers-in-the-pnl/floor_07.jpg",
+        "posts/013-answers-in-the-pnl/floor_08.jpg",
+        "posts/013-answers-in-the-pnl/floor_09.jpg",
+        "posts/013-answers-in-the-pnl/floor_10.jpg"
+      ],
+      "tags": "topic:operations hook:contrast format:carousel10 source:from-the-pnl-to-the-shop-floor",
+      "_note": "Approved by Ty 2026-12-17 in chat."
+    },
+    {
+      "slug": "014-the-next-load",
+      "title": "The next load",
+      "status": "ready",
+      "publish_at": "2026-12-18",
+      "publish_slot": "17:50",
+      "caption": "posts/014-the-next-load/caption.txt",
+      "slides": [
+        "posts/014-the-next-load/dock_01.jpg",
+        "posts/014-the-next-load/dock_02.jpg",
+        "posts/014-the-next-load/dock_03.jpg",
+        "posts/014-the-next-load/dock_04.jpg",
+        "posts/014-the-next-load/dock_05.jpg",
+        "posts/014-the-next-load/dock_06.jpg",
+        "posts/014-the-next-load/dock_07.jpg",
+        "posts/014-the-next-load/dock_08.jpg",
+        "posts/014-the-next-load/dock_09.jpg",
+        "posts/014-the-next-load/dock_10.jpg"
+      ],
+      "tags": "topic:transportation hook:question format:carousel10 source:we-found-129k-in-a-17-truck-fleet-and-fixed-it-for-34k",
+      "_note": "Approved by Ty 2026-12-17 in chat."
     }
   ]
 }
