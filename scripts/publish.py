@@ -17,6 +17,7 @@ Env:
 """
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -126,6 +127,21 @@ def pick_entry(queue):
     return None
 
 
+def cap_hashtags(caption, limit=5):
+    """Instagram allows five hashtags per post. Keep the first five."""
+    seen = 0
+
+    def keep(m):
+        nonlocal seen
+        seen += 1
+        return m.group(0) if seen <= limit else ""
+
+    out = re.sub(r"(?<![\w&])#[A-Za-z]\w*[ \t]*", keep, caption).strip()
+    if seen > limit:
+        print(f"hashtags: kept the first {limit} of {seen}")
+    return out
+
+
 def publish_reel(entry, caption):
     """Reels: one container with a public video_url, then publish.
     Meta transcodes the video inside the container; wait_ready covers it."""
@@ -175,6 +191,7 @@ def main():
     caption_path = os.path.join(ROOT, entry["caption"])
     with open(caption_path) as f:
         caption = f.read().strip()
+    caption = cap_hashtags(caption)
     if len(caption) > 2200:
         fail(f"caption is {len(caption)} chars, over the 2200 limit")
 
