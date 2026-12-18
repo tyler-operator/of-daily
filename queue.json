@@ -254,7 +254,7 @@
     {
       "slug": "013-answers-in-the-pnl",
       "title": "The answers are in the P&L",
-      "status": "ready",
+      "status": "published",
       "publish_at": "2026-12-18",
       "caption": "posts/013-answers-in-the-pnl/caption.txt",
       "slides": [
@@ -270,7 +270,9 @@
         "posts/013-answers-in-the-pnl/floor_10.jpg"
       ],
       "tags": "topic:operations hook:contrast format:carousel10 source:from-the-pnl-to-the-shop-floor",
-      "_note": "Approved by Ty 2026-12-17 in chat."
+      "_note": "Approved by Ty 2026-12-17 in chat.",
+      "published_at": "2026-12-18T03:47:27Z",
+      "media_id": "17917002036581119"
     },
     {
       "slug": "014-the-next-load",
